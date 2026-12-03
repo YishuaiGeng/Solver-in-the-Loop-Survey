@@ -160,16 +160,16 @@ def render():
         outputs['analysis/' + filename] = buf.getvalue()
 
     links = load('manuscript/links.json')
-    link_labels = [('arxiv_url','arXiv'),('pdf_url','Paper PDF'),('doi_url','Publication / DOI')]
-    paper_links = [f'[{label}](<{links[key]}>)' for key,label in link_labels if links[key]!='not_reported']
+    paper_url = next((links[key] for key in ('doi_url','pdf_url') if links[key]!='not_reported'), None)
+    paper_link = source_link('Paper', paper_url) if paper_url else 'Paper · coming soon'
     paper_status = {
-        'in_preparation': 'Preprint in preparation.',
+        'in_preparation': 'Manuscript in preparation.',
         'preprint': 'Preprint available.',
         'published': 'Published paper.',
     }[links['status']]
-    paper_nav = ' · '.join([*paper_links, '[Manuscript](manuscript/README.md)'])
+    paper_nav = paper_link
     citation_status = 'Cite the companion repository when using its catalogue, data, or figures.'
-    if paper_links:
+    if paper_url:
         citation_status = 'Cite the survey using its public paper record. ' + citation_status
     manuscript = [
         '# Solver-in-the-Loop: A Survey of Symbolic Solver Integration in Large Language Model Reasoning', '',
@@ -179,8 +179,7 @@ def render():
         paper_status, '',
         f"Companion materials correspond to the manuscript snapshot dated {snap['manuscript_snapshot_date']}.", '',
     ]
-    if paper_links:
-        manuscript += [' · '.join(paper_links), '']
+    manuscript += [paper_link, '']
     manuscript += [
         '## Reading guide', '',
         '| Manuscript sections | Companion materials |',

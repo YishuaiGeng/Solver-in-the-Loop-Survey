@@ -1,5 +1,12 @@
 # Updates
 
+## 2026-12-03 — Final manuscript alignment
+
+- Synchronized the project homepage abstract, figure captions, and all twelve numbered figures with the finalized manuscript, including both Figure 2 panels.
+- Updated the manuscript bibliography, taxonomy display, and benchmark examples from the final manuscript inputs while retaining the confirmed study catalogue and existing snapshot tags.
+- Replaced the homepage's arXiv announcement with a generic Paper entry reserved for a verified publication or PDF link.
+- Combined Figure 2's search and study-selection panels into one carousel item with a shared caption; the carousel now follows Figures 1–12.
+
 ## 2026-11-21 — Companion refresh
 
 - Reorganized the repository homepage around the author-supplied SVG, current manuscript title and byline, and direct links to the catalogue, figures, and citation data.

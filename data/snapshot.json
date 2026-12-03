@@ -1,20 +1,20 @@
 {
   "version": "v0.2.2",
   "release_date": "2026-10-13",
-  "companion_snapshot_date": "2026-11-21",
+  "companion_snapshot_date": "2026-12-03",
   "snapshot_status": "Current main-branch data; retained tag identifies the earlier fixed release",
   "eligibility_start": "2020-01-01",
   "eligibility_end": "2026-10-31",
   "evidence_snapshot_date": "2026-11-04",
-  "manuscript_snapshot_date": "2026-11-21",
+  "manuscript_snapshot_date": "2026-12-03",
   "historical_search_dates": [
     "2026-09-09",
     "2026-10-11"
   ],
   "studies": 1459,
   "reports": 1745,
-  "manuscript_references": 503,
-  "taxonomy_method_placements": 211,
+  "manuscript_references": 499,
+  "taxonomy_method_placements": 213,
   "literature_classes": {
     "core_method": 1254,
     "evaluation_diagnostic": 205
@@ -42,9 +42,9 @@
   },
   "missing_source_links": 0,
   "manuscript_citation_snapshot": {
-    "compiled_pdf_sha256": "4b2defb2e3222def68c02716e071da5915bc02bb29f75fd5a5f17c1c542bce10",
-    "bibliography_sha256": "b676fb685bd40ba4112e869718f3b9ee1cc08b10c7f1f73c8b448ab150e7d94f",
-    "active_keys_sha256": "2a5a8a8a4749203e2d9681b698f3b0e1cb7dced0e8e9cc9e7477ac4ef1c8e2f3",
+    "compiled_pdf_sha256": "e5c146ba6e3fa1c029c91322fee4042748d6419a97b54905fb060c79340b8d3f",
+    "bibliography_sha256": "bafb8c8b2eafde835e6026653d7df3096c15ec6354f7955b421d49faf489278b",
+    "active_keys_sha256": "38ac54c857cc18bfa5f3126de47a26d35217eeb0761054aaaef76521b32fbbc1",
     "basis": "Current compiled manuscript, including figure and table citations"
   },
   "source_snapshots": [
@@ -74,7 +74,7 @@
     },
     {
       "name": "manuscript_bibliography",
-      "sha256": "b676fb685bd40ba4112e869718f3b9ee1cc08b10c7f1f73c8b448ab150e7d94f"
+      "sha256": "bafb8c8b2eafde835e6026653d7df3096c15ec6354f7955b421d49faf489278b"
     },
     {
       "name": "benchmark_overview",
@@ -110,15 +110,15 @@
     },
     {
       "name": "current_taxonomy",
-      "sha256": "86cb1c3e9edd469ef3e9a378057e34abb0df7533e9d2f74cf405614a96cd490b"
+      "sha256": "14f94fd34a3d714053932e742539ceed251fdf67e0a66642db036132a066be4e"
     },
     {
       "name": "current_taxonomy_data",
-      "sha256": "77edc2779615fa2ef49c11356255d7ea2ff08204edc009b5199809f1c0cb92dd"
+      "sha256": "fc398d951977770b4f7123ac4e71e688620210a56f91a9c6556bde6fc45c71bd"
     },
     {
       "name": "current_benchmark_table",
-      "sha256": "33f2029254c8bb2c05738f23e82dafd27fc9ef92733ec05c377e3874c3719332"
+      "sha256": "c49b1f30f4fe622e500128946c105d7c56f83a1bc8774b5f8255f40ed52cf334"
     },
     {
       "name": "october_confirmed_studies",
@@ -140,67 +140,67 @@
   "figures": [
     {
       "asset": "assets/figures/overview.png",
-      "source_sha256": "ea6b5248a5322631e68c8f3f34272df988aba8d6b05cafc4f43dc7275f3b4725",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "4268c8c0bf5f06b510ca062f9cb7410206e8ca814cda1d2ac33b5459800b6308",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/symbolic-solving.png",
-      "source_sha256": "4fe84b5ec337c975bcf4c81d972f83c4fb480e6bbe630099bb7088a12671a170",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "1541d76479773f0c6d835f5ac201deaa7b732d90628f7f5f93129ea17d4e2099",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/verification.png",
-      "source_sha256": "acc8d1c11f3a00741b514a603f347da86ae7df6d80086add80268cde09c16b6c",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "45cc0cabf21623305ff1778838dfa3dcd8a13bc1307688fef1c37725ebf4d3b1",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/diagnosis-repair.png",
-      "source_sha256": "3927a87a8ba8f535f9065f82ce81b2441602c48c84fbc77b5a7252781e146e48",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "8b1582b8b060e3ae9c9f5de248bccf381b96b1b96c70d12daa4389bce600e8e3",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/search-control.png",
-      "source_sha256": "0d4b662f1b7026ad517df0ee29ae00f39e9982d46caca470c1c68e831aad855d",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "2ca8f840d92220954dbec5a4d2cc6c46183848ac6f49763addbae59d4e971a70",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/learning-supervision.png",
-      "source_sha256": "8ba4494c84186232517a6fab166c117ce97f322409053d98f94ff377fcdddc98",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "84699cd44b06baf90a9a2a95f9cef6476f4f0a3a578ae75817c48d517ecd4351",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/assurance-scope.png",
-      "source_sha256": "64de7dd60f9a0a4dcdf99d26005debcbb0da8415bea192d1bdc711608fe003a8",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "c093f001e63fa5b763ea6376d277197808df902af30b09b4af6716641f46f94f",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/search-provenance.png",
-      "source_sha256": "c32a4717f589c913456c8d9ffe77a178cce6b8cefe61cd2e91379b68c42306c0",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "fd00d1df28fceaf9364e7306097549b3a6837691a89b34de4e3c86bb5b7e34e8",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px; manuscript trim applied"
     },
     {
       "asset": "assets/figures/study-selection.png",
-      "source_sha256": "0b726f1abddadd7e80454dc6e4bfb3714c1b7736c8966fcd29df2c6d83e1759d",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "ac732c91c3d715d2736bfe99336f75fec2dd46a11666b1420a4046718ba0fd3b",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/role-integration.png",
-      "source_sha256": "33397023be78af09322967bce17126e8cfb0cb89ec80d3c9c934d1fbab1f83a2",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "362298b60da7a1414d6f4d9cd6d7c1c54444d9dfcc1fff437eff9cfa06e7f7c1",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/interaction-overview.png",
-      "source_sha256": "c3bcf6b117029b23164810b66d36023308c90ae369acf14a35438a6bf297da19",
-      "operation": "Existing standalone PDF rendered to RGB PNG; aspect ratio preserved; maximum dimension 2000 px"
+      "source_sha256": "9c8bada1d054d3b69c1ce6f120a2b4d12c09e8f5a07f88ad9e8d50d684a7e29f",
+      "operation": "Current manuscript PDF artwork rendered to RGB PNG; aspect ratio preserved; maximum dimension 3200 px"
     },
     {
       "asset": "assets/figures/solver-evolution.png",
-      "source_sha256": "e6591ff3e2136820f2d809f0b9f44aebf7ff6f2ec44e382756c5163e0f4db98b",
+      "source_sha256": "e5c146ba6e3fa1c029c91322fee4042748d6419a97b54905fb060c79340b8d3f",
       "operation": "Artwork of compiled Figure 3, cropped above the caption and rendered to RGB PNG"
     },
     {
       "asset": "assets/figures/taxonomy.png",
-      "source_sha256": "e6591ff3e2136820f2d809f0b9f44aebf7ff6f2ec44e382756c5163e0f4db98b",
+      "source_sha256": "e5c146ba6e3fa1c029c91322fee4042748d6419a97b54905fb060c79340b8d3f",
       "operation": "Artwork of compiled Figure 4, cropped above the caption and rendered to RGB PNG"
     },
     {

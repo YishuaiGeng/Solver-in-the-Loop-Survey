@@ -4,7 +4,7 @@
 
 Use **Ctrl+F / ⌘F** to find a paper title, author or citation key. Follow a linked title to its recorded source.
 
-503 entries cited by the current manuscript snapshot. This includes background, resources and related surveys, so it differs from the 1,459-study eligibility corpus. An absent study link does not establish exclusion.
+499 entries cited by the current manuscript snapshot. This includes background, resources and related surveys, so it differs from the 1,459-study eligibility corpus. An absent study link does not establish exclusion.
 
 Bibliographic fields are exported from the manuscript library; study associations use retained key mappings and exact arXiv identifiers. Aliases can map to several study IDs and are preserved without merging. Online availability and publication status have not been rechecked for this release.
 
@@ -39,7 +39,7 @@ Study IDs: `STUDY-OCT26-2610.20676`
 <a id="ahmaditeshnizi2024optimus"></a>
 **ahmaditeshnizi2024optimus** · OptiMUS: Scalable Optimization Modeling with (MI)LP Solvers and Large Language Models
 
-AhmadiTeshnizi, Ali and Gao, Wenzhi and Udell, Madeleine. 2024. Proceedings of the International Conference on Machine Learning (ICML).
+AhmadiTeshnizi, Ali and Gao, Wenzhi and Udell, Madeleine. 2024. International Conference on Machine Learning (ICML).
 
 Study association: `not_reported`.
 
@@ -403,7 +403,7 @@ Study IDs: `STUDY-494cf54ddbf1712a151ac79d`
 <a id="cao2024rtpbench"></a>
 **cao2024rtpbench** · RTPbench: A Natural Language to Temporal Logic Translation Benchmark for Multi Robot Heterogeneous Task Planning
 
-Baiheng Cao and Yaonan Wang and Yijia Zhang and Bo Ouyang. 2024. 2024 IEEE International Conference on Unmanned Systems (ICUS).
+Baiheng Cao and Yaonan Wang and Yijia Zhang and Bo Ouyang. 2024. IEEE International Conference on Unmanned Systems (ICUS).
 
 Study association: `not_reported`.
 
@@ -452,7 +452,7 @@ Study IDs: `STUDY-aada8729bc7a18e33841bcdb`
 <a id="chen2021humaneval"></a>
 **chen2021humaneval** · [Evaluating Large Language Models Trained on Code](<https://arxiv.org/abs/2107.03374>)
 
-Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and others. 2021. not\_reported.
+Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and Jared Kaplan and Harri Edwards and Yuri Burda and Nicholas Joseph and Greg Brockman and Alex Ray and Raul Puri and Gretchen Krueger and Michael Petrov and Heidy Khlaaf and Girish Sastry and Pamela Mishkin and Brooke Chan and Scott Gray and Nick Ryder and Mikhail Pavlov and Alethea Power and Lukasz Kaiser and Mohammad Bavarian and Clemens Winter and Philippe Tillet and Felipe Petroski Such and Dave Cummings and Matthias Plappert and Fotios Chantzis and Elizabeth Barnes and Ariel Herbert-Voss and William Hebgen Guss and Alex Nichol and Alex Paino and Nikolas Tezak and Jie Tang and Igor Babuschkin and Suchir Balaji and Shantanu Jain and William Saunders and Christopher Hesse and Andrew N. Carr and Jan Leike and Josh Achiam and Vedant Misra and Evan Morikawa and Alec Radford and Matthew Knight and Miles Brundage and Mira Murati and Katie Mayer and Peter Welinder and Bob McGrew and Dario Amodei and Sam McCandlish and Ilya Sutskever and Wojciech Zaremba. 2021. not\_reported.
 
 Study association: `not_reported`.
 
@@ -543,7 +543,7 @@ Study IDs: `STUDY-2e47e68aebbfd0a81497f329`
 <a id="chollet2025arcagi2"></a>
 **chollet2025arcagi2** · [ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems](<https://arxiv.org/abs/2505.11831>)
 
-Chollet, François and Knoop, Mike and Kamradt, Gregory and others. 2025. not\_reported.
+Chollet, François and Knoop, Mike and Kamradt, Gregory and Landers, Bryan and Pinkard, Henry. 2025. not\_reported.
 
 Study association: `not_reported`.
 
@@ -578,7 +578,7 @@ Study association: `not_reported`.
 <a id="cobbe2021training"></a>
 **cobbe2021training** · [Training Verifiers to Solve Math Word Problems](<https://arxiv.org/abs/2110.14168>)
 
-Karl Cobbe and Vineet Kosaraju and Mohammad Bavarian and others. 2021. not\_reported.
+Karl Cobbe and Vineet Kosaraju and Mohammad Bavarian and Mark Chen and Heewoo Jun and Lukasz Kaiser and Matthias Plappert and Jerry Tworek and Jacob Hilton and Reiichiro Nakano and Christopher Hesse and John Schulman. 2021. not\_reported.
 
 Study association: `not_reported`.
 
@@ -620,7 +620,7 @@ Study association: `not_reported`.
 <a id="corpus20261009209c2a554adc"></a>
 **corpus20261009209c2a554adc** · LeanProgress: Guiding Search for Neural Theorem Proving via Proof Progress Prediction
 
-George, R.J. and Huang, S. and Song, P. and Anandkumar, A.. 2025. Transactions on Machine Learning Research.
+George, R. J. and Huang, S. and Song, P. and Anandkumar, A.. 2025. Transactions on Machine Learning Research.
 
 Study association: `not_reported`.
 
@@ -634,21 +634,21 @@ Study association: `not_reported`.
 <a id="corpus202610094d4b661fd952"></a>
 **corpus202610094d4b661fd952** · Intermediate Languages Matter: Formal Languages and LLMs affect Neurosymbolic Reasoning
 
-Beiser, A. and Penz, D. and Musliu, N.. 2025. Joint of Posters, Demos, Workshops, and Tutorials of the 21st International Conference on Semantic Systems (SEMANTiCS-PDWT).
+Beiser, A. and Penz, D. and Musliu, N.. 2025. Joint of Posters, Demos, Workshops, and Tutorials of the International Conference on Semantic Systems (SEMANTiCS-PDWT).
 
 Study association: `not_reported`.
 
 <a id="corpus20261009581cdc3e93ed"></a>
-**corpus20261009581cdc3e93ed** · CASP: An Evaluation Dataset for Formal Verification of C Code
+**corpus20261009581cdc3e93ed** · [CASP: An Evaluation Dataset for Formal Verification of C Code](<https://doi.org/10.1007/978-3-032-07132-3_5>)
 
-Niclas Hertzberg and Merlijn Sevenhuijsen and Liv Kåreborn and Anna Lokrantz. 2026. not\_reported.
+Niclas Hertzberg and Merlijn Sevenhuijsen and Liv Kåreborn and Anna Lokrantz. 2026. Bridging the Gap Between AI and Reality (AISoLA).
 
 Study association: `not_reported`.
 
 <a id="corpus20261009682dc78bec8b"></a>
 **corpus20261009682dc78bec8b** · Efficient PRM Training Data Synthesis via Formal Verification
 
-Kamoi, Ryo and Zhang, Yusen and Zhang, Nan and Das, Sarkar Snigdha Sarathi and Zhang, Ranran Haoran and Yin, Wenpeng and Zhang, Rui. 2026. Findings of the Association for Computational Linguistics (ACL).
+Kamoi, Ryo and Zhang, Yusen and Zhang, Nan and Das, Sarkar Snigdha Sarathi and Zhang, Ranran Haoran and Yin, Wenpeng and Zhang, Rui. 2026. Findings of the Association for Computational Linguistics: ACL.
 
 Study association: `not_reported`.
 
@@ -667,23 +667,23 @@ Xin, R. and Xi, C. and Yang, J. and Chen, F. and Wu, H. and Xiao, X. and Sun, Y.
 Study association: `not_reported`.
 
 <a id="corpus202610097f862d4a9edb"></a>
-**corpus202610097f862d4a9edb** · TRIGO: Benchmarking Formal Mathematical Proof Reduction for Generative Language Models
+**corpus202610097f862d4a9edb** · [TRIGO: Benchmarking Formal Mathematical Proof Reduction for Generative Language Models](<https://doi.org/10.18653/v1/2023.emnlp-main.711>)
 
-Xiong, J. and Shen, J. and Yuan, Y. and Wang, H. and Yin, Y. and Liu, Z. and Li, L. and Guo, Z. and Cao, Q. and Huang, Y. and Zheng, C. and Liang, X. and Zhang, M. and Liu, Q.. 2023. not\_reported.
+Xiong, J. and Shen, J. and Yuan, Y. and Wang, H. and Yin, Y. and Liu, Z. and Li, L. and Guo, Z. and Cao, Q. and Huang, Y. and Zheng, C. and Liang, X. and Zhang, M. and Liu, Q.. 2023. Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 Study association: `not_reported`.
 
 <a id="corpus202610097fd9cfb9dffb"></a>
-**corpus202610097fd9cfb9dffb** · LARGE LANGUAGE MODELS MEET SYMBOLIC PROVERS FOR LOGICAL REASONING EVALUATION
+**corpus202610097fd9cfb9dffb** · Large Language Models Meet Symbolic Provers for Logical Reasoning Evaluation
 
-Qi, C. and Ma, R. and Li, B. and Du, H. and Hui, B. and Wu, J. and Laili, Y. and He, C.. 2025. not\_reported.
+Qi, C. and Ma, R. and Li, B. and Du, H. and Hui, B. and Wu, J. and Laili, Y. and He, C.. 2025. International Conference on Learning Representations (ICLR).
 
 Study association: `not_reported`.
 
 <a id="corpus202610098105bca28867"></a>
-**corpus202610098105bca28867** · QUITE: Quantifying Uncertainty in Natural Language Text in Bayesian Reasoning Scenarios
+**corpus202610098105bca28867** · [QUITE: Quantifying Uncertainty in Natural Language Text in Bayesian Reasoning Scenarios](<https://doi.org/10.18653/v1/2024.emnlp-main.153>)
 
-Schrader, T.P. and Lange, L. and Razniewski, S. and Friedrich, A.. 2024. not\_reported.
+Schrader, Timo Pierre and Lange, Lukas and Razniewski, Simon and Friedrich, Annemarie. 2024. Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 Study association: `not_reported`.
 
@@ -697,14 +697,14 @@ Study association: `not_reported`.
 <a id="corpus202610099066766d45e7"></a>
 **corpus202610099066766d45e7** · CLEVER: A Curated Benchmark for Formally Verified Code Generation
 
-Thakur, A. and Lee, J. and Tsoukalas, G. and Sistla, M. and Zhao, M. and Zetzsche, S. and Durrett, G. and Yue, Y. and Chaudhuri, S.. 2025. not\_reported.
+Thakur, A. and Lee, J. and Tsoukalas, G. and Sistla, M. and Zhao, M. and Zetzsche, S. and Durrett, G. and Yue, Y. and Chaudhuri, S.. 2025. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study association: `not_reported`.
 
 <a id="corpus2026100994cd245dc1ff"></a>
-**corpus2026100994cd245dc1ff** · Selene: Pioneering Automated Proof in Software Verification
+**corpus2026100994cd245dc1ff** · [Selene: Pioneering Automated Proof in Software Verification](<https://doi.org/10.18653/v1/2024.acl-long.98>)
 
-Zhang, L. and Lu, S. and Duan, N.. 2024. not\_reported.
+Zhang, L. and Lu, S. and Duan, N.. 2024. Annual Meeting of the Association for Computational Linguistics (ACL).
 
 Study association: `not_reported`.
 
@@ -718,28 +718,28 @@ Study association: `not_reported`.
 <a id="corpus20261009acbddbfe4ed5"></a>
 **corpus20261009acbddbfe4ed5** · PROC2PDDL: Open-Domain Planning Representations from Texts
 
-Zhang, T. and Zhang, L. and Hou, Z. and Wang, Z. and Gu, Y. and Clark, P. and Callison-Burch, C. and Tandon, N.. 2024. not\_reported.
+Zhang, T. and Zhang, L. and Hou, Z. and Wang, Z. and Gu, Y. and Clark, P. and Callison-Burch, C. and Tandon, N.. 2024. Workshop on Natural Language Reasoning and Structured Explanations (NLRSE).
 
 Study association: `not_reported`.
 
 <a id="corpus20261009c8082bf64b16"></a>
 **corpus20261009c8082bf64b16** · SokoBench: Evaluating Long-Horizon Planning and Reasoning in Large Language Models
 
-Monti, S. and Nicolini, C. and Pellegrini, G. and Staiano, J. and Lepri, B.. 2026. not\_reported.
+Monti, S. and Nicolini, C. and Pellegrini, G. and Staiano, J. and Lepri, B.. 2026. Transactions on Machine Learning Research.
 
 Study association: `not_reported`.
 
 <a id="corpus20261009d7f3e5b5c1fc"></a>
 **corpus20261009d7f3e5b5c1fc** · Ineq-Comp: Benchmarking Human-Intuitive Compositional Reasoning in Automated Theorem Proving on Inequalities
 
-Zhao, H. and Geng, Y. and Tang, S. and Lin, Y. and Lyu, B. and Lin, H. and Jin, C. and Arora, S.. 2025. not\_reported.
+Zhao, H. and Geng, Y. and Tang, S. and Lin, Y. and Lyu, B. and Lin, H. and Jin, C. and Arora, S.. 2025. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study association: `not_reported`.
 
 <a id="corpus20261009dea0b8561a54"></a>
-**corpus20261009dea0b8561a54** · Natural2CTL: A Dataset for Natural Language Requirements and Their CTL Formal Equivalents.
+**corpus20261009dea0b8561a54** · [Natural2CTL: A Dataset for Natural Language Requirements and Their CTL Formal Equivalents](<https://doi.org/10.1007/978-3-031-57327-9_13>)
 
-Rim Zrelli and Henrique Amaral Misson and Maroua Ben Attia and Felipe Gohring de Magalhaes and Abdo Shabah and Gabriela Nicolescu. 2024. not\_reported.
+Rim Zrelli and Henrique Amaral Misson and Maroua Ben Attia and Felipe Gohring de Magalhaes and Abdo Shabah and Gabriela Nicolescu. 2024. Requirements Engineering: Foundation for Software Quality (REFSQ).
 
 Study association: `not_reported`.
 
@@ -767,7 +767,7 @@ Study IDs: `STUDY-8bb2b4e7256504a96fdefc34`
 <a id="cotnareanu2026abductive2"></a>
 **cotnareanu2026abductive2** · [Abductive Reasoning with Probabilistic Commonsense](<https://arxiv.org/abs/2605.08011>)
 
-Joseph Cotnareanu and Chiara Roverato and Han Zhou and Didier Chetelat and Yingxue Zhang and Mark Coates. 2026. not\_reported.
+Joseph Cotnareanu and Chiara Roverato and Han Zhou and Didier Chetelat and Yingxue Zhang and Mark Coates. 2026. International Conference on Machine Learning (ICML).
 
 Study IDs: `STUDY-dd67fd51fb18ebec28582955`
 
@@ -793,16 +793,9 @@ Lachlan McGinness and Peter Baumgartner. 2026. Australasian Joint Conference on 
 Study association: `not_reported`.
 
 <a id="coverage20261009s248"></a>
-**coverage20261009s248** · [BarrierBench: Evaluating Large Language Models for Safety Verification in Dynamical Systems](<https://arxiv.org/abs/2511.09363v2>)
+**coverage20261009s248** · [BarrierBench: Evaluating Large Language Models for Safety Verification in Dynamical Systems](<https://arxiv.org/abs/2511.09363>)
 
 Ali Taheri and Alireza Taban and Sadegh Soudjani and Ashutosh Trivedi. 2026. not\_reported.
-
-Study association: `not_reported`.
-
-<a id="coverage20261009s252"></a>
-**coverage20261009s252** · [LGMT: Logic-Grounded Metamorphic Testing for evaluating the reasoning reliability of LLMs](<https://doi.org/10.1016/j.knosys.2026.116324>)
-
-Zenghui Zhou and Man Li and Xiaoke Fang and Xinyi Zhou and Weibin Lin and Zheng Zheng. 2026. Knowledge-Based Systems.
 
 Study association: `not_reported`.
 
@@ -886,14 +879,21 @@ Study association: `not_reported`.
 <a id="demoura2021lean"></a>
 **demoura2021lean** · The Lean 4 Theorem Prover and Programming Language
 
-de Moura, Leonardo and Ullrich, Sebastian. 2021. Automated Deduction – CADE 28 (CADE).
+de Moura, Leonardo and Ullrich, Sebastian. 2021. International Conference on Automated Deduction (CADE).
+
+Study association: `not_reported`.
+
+<a id="deraedt2007problog"></a>
+**deraedt2007problog** · ProbLog: A Probabilistic Prolog and Its Application in Link Discovery
+
+De Raedt, Luc and Kimmig, Angelika and Toivonen, Hannu. 2007. International Joint Conference on Artificial Intelligence (IJCAI).
 
 Study association: `not_reported`.
 
 <a id="deveci2026arggym"></a>
 **deveci2026arggym** · [ArgGYM: A Procedural, Engine-Verified Benchmark for Structured Defeasible Reasoning](<https://arxiv.org/abs/2609.38409>)
 
-İbrahim Ethem Deveci and Funda Tan Çalık and Barış Deniz Sağlam and Duygu Ataman. 2026. not\_reported.
+Deveci, İbrahim Ethem and Funda Tan Çalık and Barış Deniz Sağlam and Duygu Ataman. 2026. not\_reported.
 
 Study IDs: `STUDY-SEP26-2609.38409`
 
@@ -984,14 +984,14 @@ Study IDs: `STUDY-a956caa5203553a63921356f`
 <a id="gao2025herald"></a>
 **gao2025herald** · [Herald: A Natural Language Annotated Lean 4 Dataset](<https://www.scopus.com/pages/publications/105010281745?origin=resultslist>)
 
-Gao, Guoxiong and Wang, Yutong and Jiang, Jiedong and others. 2025. International Conference on Learning Representations (ICLR).
+Gao, Guoxiong and Wang, Yutong and Jiang, Jiedong and Gao, Qi and Qin, Zihan and Xu, Tianyi and Dong, Bin. 2025. International Conference on Learning Representations (ICLR).
 
 Study IDs: `STUDY-e41436f7cca6773a342dacbe`
 
 <a id="gao2025omnimath"></a>
 **gao2025omnimath** · Omni-MATH: A Universal Olympiad Level Mathematic Benchmark for Large Language Models
 
-Gao, Bofei and Song, Feifan and Yang, Zhe and others. 2025. International Conference on Learning Representations (ICLR).
+Gao, Bofei and Song, Feifan and Yang, Zhe and Cai, Zefan and Miao, Yibo and Dong, Qingxiu and Li, Lei and Ma, Chenghao and Chen, Liang and Xu, Runxin and Tang, Zhengyang and Wang, Benyou and Zan, Daoguang and Quan, Shanghaoran and Zhang, Ge and Sha, Lei and Zhang, Yichang and Ren, Xuancheng and Liu, Tianyu and Chang, Baobao. 2025. International Conference on Learning Representations (ICLR).
 
 Study association: `not_reported`.
 
@@ -1012,7 +1012,7 @@ Study association: `not_reported`.
 <a id="geifman2017selective"></a>
 **geifman2017selective** · [Selective Classification for Deep Neural Networks](<https://proceedings.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Paper.pdf>)
 
-Geifman, Yonatan and El-Yaniv, Ran. 2017. Advances in Neural Information Processing Systems.
+Geifman, Yonatan and El-Yaniv, Ran. 2017. Advances in Neural Information Processing Systems (NeurIPS).
 
 Study association: `not_reported`.
 
@@ -1024,7 +1024,7 @@ Gelfond, Michael and Lifschitz, Vladimir. 1988. International Conference and Sym
 Study association: `not_reported`.
 
 <a id="gestrin2024nl2plan"></a>
-**gestrin2024nl2plan** · [NL2Plan: Robust LLM-Driven Planning from Minimal Text Descriptions](<https://arxiv.org/abs/2405.04215v2>)
+**gestrin2024nl2plan** · [NL2Plan: Robust LLM-Driven Planning from Minimal Text Descriptions](<https://arxiv.org/abs/2405.04215>)
 
 Gestrin, Elliot and Kuhlmann, Marco and Seipp, Jendrik. 2024. not\_reported.
 
@@ -1096,7 +1096,7 @@ Study association: `not_reported`.
 <a id="han2024interpret"></a>
 **han2024interpret** · [INTERPRET: Interactive Predicate Learning from Language Feedback for Generalizable Task Planning](<https://doi.org/10.15607/rss.2024.xx.034>)
 
-Muzhi Han and Yifeng Zhu and Song-Chun Zhu and Ying Nian Wu and Yuke Zhu. 2024. Robotics: Science and Systems XX (RSS).
+Muzhi Han and Yifeng Zhu and Song-Chun Zhu and Ying Nian Wu and Yuke Zhu. 2024. Robotics: Science and Systems (RSS).
 
 Study IDs: `STUDY-f7d3ca5913141d3b66a61122`
 
@@ -1108,9 +1108,9 @@ Han, Hojae and Kim, Jongyoon and Park, Sanghyeok and Cheon, Dongwook and Park, Y
 Study IDs: `STUDY-SEP26-2608.29270`
 
 <a id="he2024olympiadbench"></a>
-**he2024olympiadbench** · OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems
+**he2024olympiadbench** · [OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems](<https://doi.org/10.18653/v1/2024.acl-long.211>)
 
-He, Chaoqun and Luo, Renjie and Bai, Yuzhuo and others. 2024. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL).
+He, Chaoqun and Luo, Renjie and Bai, Yuzhuo and Hu, Shengding and Thai, Zhen and Shen, Junhao and Hu, Jinyi and Han, Xu and Huang, Yujie and Zhang, Yuxiang and Liu, Jie and Qi, Lei and Liu, Zhiyuan and Sun, Maosong. 2024. Annual Meeting of the Association for Computational Linguistics (ACL).
 
 Study association: `not_reported`.
 
@@ -1131,7 +1131,7 @@ Study association: `not_reported`.
 <a id="hendrycks2021math"></a>
 **hendrycks2021math** · Measuring Mathematical Problem Solving with the MATH Dataset
 
-Hendrycks, Dan and Burns, Collin and Kadavath, Saurav and others. 2021. Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS).
+Hendrycks, Dan and Burns, Collin and Kadavath, Saurav and Arora, Akul and Basart, Steven and Tang, Eric and Song, Dawn and Steinhardt, Jacob. 2021. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study association: `not_reported`.
 
@@ -1194,7 +1194,7 @@ Study IDs: `STUDY-SEP26-2609.21492`
 <a id="huang2024mamo"></a>
 **huang2024mamo** · LLMs for Mathematical Modeling: Towards Bridging the Gap between Natural and Mathematical Languages
 
-Huang, Xuhan and Shen, Qingning and Hu, Yan and Gao, Anningzhe and Wang, Benyou. 2025. Findings of the Association for Computational Linguistics 2025 (NAACL).
+Huang, Xuhan and Shen, Qingning and Hu, Yan and Gao, Anningzhe and Wang, Benyou. 2025. Findings of the Association for Computational Linguistics: NAACL.
 
 Study association: `not_reported`.
 
@@ -1276,9 +1276,9 @@ Sumit Kumar Jha and Susmit Jha and Patrick Lincoln and Nathaniel D. Bastian and 
 Study IDs: `STUDY-4274bf5e0123522b14b0d921`
 
 <a id="jha2025itbench"></a>
-**jha2025itbench** · [ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks](<https://arxiv.org/abs/2502.05352>)
+**jha2025itbench** · ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks
 
-Saurabh Jha and Rohan Arora and Yuji Watanabe and Takumi Yanagawa and Yinfang Chen and others. 2025. not\_reported.
+Saurabh Jha and Rohan R. Arora and Yuji Watanabe and Takumi Yanagawa and Yinfang Chen and Jackson Clark and Bhavya Bhavya and Mudit Verma and Harshit Kumar and Hirokuni Kitahara and Noah Zheutlin and Saki Takano and Divya Pathak and Felix George and Xinbo Wu and Bekir O. Turkkan and Gerard Vanloo and Michael Nidd and Ting Dai and Oishik Chatterjee and Pranjal Gupta and Suranjana Samanta and Pooja Aggarwal and Rong Lee and Jae-Wook Ahn and Debanjana Kar and Amit Paradkar and Yu Deng and Pratibha Moogi and Prateeti Mohapatra and Naoki Abe and Chandrasekhar Narayanaswami and Tianyin Xu and Lav R. Varshney and Ruchi Mahindru and Anca Sailer and Laura Shwartz and Daby Sow and Nicholas C. M. Fuller and Ruchir Puri. 2025. International Conference on Machine Learning (ICML).
 
 Study association: `not_reported`.
 
@@ -1383,7 +1383,7 @@ Study IDs: `STUDY-062bd1fda8f15c7b94545174`
 <a id="kasibatla2026cobblestone"></a>
 **kasibatla2026cobblestone** · [Cobblestone: A Divide-and-Conquer Approach for Automating Formal Verification](<https://arxiv.org/abs/2410.19940>)
 
-Saketh Ram Kasibatla and Arpan Agrawal and Yuriy Brun and Sorin Lerner and Talia Ringer and Emily First. 2026. Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE).
+Saketh Ram Kasibatla and Arpan Agrawal and Yuriy Brun and Sorin Lerner and Talia Ringer and Emily First. 2026. IEEE/ACM International Conference on Software Engineering (ICSE).
 
 Study IDs: `STUDY-835652403583f4357f265002`
 
@@ -1409,7 +1409,7 @@ Jingyu Ke and Ling-I Wu and Guoqiang Li. 2026. not\_reported.
 Study IDs: `STUDY-SEP26-2608.30803`
 
 <a id="khandelwal2024neurosymbolic"></a>
-**khandelwal2024neurosymbolic** · [A Neurosymbolic Fast and Slow Architecture for Graph Coloring](<https://arxiv.org/abs/2412.01752v2>)
+**khandelwal2024neurosymbolic** · [A Neurosymbolic Fast and Slow Architecture for Graph Coloring](<https://arxiv.org/abs/2412.01752>)
 
 Vedant Khandelwal and Vishal Pallagani and Biplav Srivastava and Francesca Rossi. 2025. not\_reported.
 
@@ -1495,7 +1495,7 @@ Study IDs: `STUDY-523fa3c6299d61d3f96aece6`
 <a id="lattuada2024verus"></a>
 **lattuada2024verus** · Verus: A Practical Foundation for Systems Verification
 
-Andrea Lattuada and Travis Hance and Jay Bosamiya and Matthias Brun and Chanhee Cho and Hayley LeBlanc and Pranav Srinivasan and Reto Achermann and Tej Chajed and Chris Hawblitzel and Jon Howell and Jacob R. Lorch and Oded Padon and Bryan Parno. 2024. ACM SIGOPS 30th Symposium on Operating Systems Principles (SOSP).
+Andrea Lattuada and Travis Hance and Jay Bosamiya and Matthias Brun and Chanhee Cho and Hayley LeBlanc and Pranav Srinivasan and Reto Achermann and Tej Chajed and Chris Hawblitzel and Jon Howell and Jacob R. Lorch and Oded Padon and Bryan Parno. 2024. ACM SIGOPS Symposium on Operating Systems Principles (SOSP).
 
 Study association: `not_reported`.
 
@@ -1537,7 +1537,7 @@ Study association: `not_reported`.
 <a id="li2024behavior1k"></a>
 **li2024behavior1k** · [BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation](<https://arxiv.org/abs/2403.09227>)
 
-Chengshu Li and Ruohan Zhang and Josiah Wong and Cem Gokmen and Sanjana Srivastava and others. 2024. not\_reported.
+Chengshu Li and Ruohan Zhang and Josiah Wong and Cem Gokmen and Sanjana Srivastava and Roberto Martín-Martín and Chen Wang and Gabrael Levine and Wensi Ai and Benjamin Martinez and Hang Yin and Michael Lingelbach and Minjune Hwang and Ayano Hiranaka and Sujay Garlanka and Arman Aydin and Sharon Lee and Jiankai Sun and Mona Anvari and Manasi Sharma and Dhruva Bansal and Samuel Hunter and Kyu-Young Kim and Alan Lou and Caleb R. Matthews and Ivan Villa-Renteria and Jerry Huayang Tang and Claire Tang and Fei Xia and Yunzhu Li and Silvio Savarese and Hyowon Gweon and C. Karen Liu and Jiajun Wu and Li Fei-Fei. 2024. not\_reported.
 
 Study association: `not_reported`.
 
@@ -1621,7 +1621,7 @@ Study IDs: `STUDY-00e63ba74309c80f2c9e2234`
 <a id="li2026symbolicreasoningsurvey"></a>
 **li2026symbolicreasoningsurvey** · [A Survey on LLM Symbolic Reasoning](<https://openreview.net/forum?id=L3zwjjdI1x>)
 
-Jindong Li and Yali Fu and Yang Yang and Jiahong Liu and Hongce Zhang and Haoxuan Li and Yutao Yue and Menglin Yang. 2026. AAAI 2026 Bridge on Logical and Symbolic Reasoning in Language Models.
+Jindong Li and Yali Fu and Yang Yang and Jiahong Liu and Hongce Zhang and Haoxuan Li and Yutao Yue and Menglin Yang. 2026. AAAI Bridge on Logical and Symbolic Reasoning in Language Models.
 
 Study association: `not_reported`.
 
@@ -1642,7 +1642,7 @@ Study IDs: `STUDY-8384df4bda17130b9c4abdab`
 <a id="lin2025zebralogic"></a>
 **lin2025zebralogic** · ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning
 
-Lin, Bill Yuchen and Bras, Ronan Le and Richardson, Kyle and Sharma, Ashish and Brahman, Faeze and others. 2025. Proceedings of the International Conference on Machine Learning (ICML).
+Lin, Bill Yuchen and Le Bras, Ronan and Richardson, Kyle and Sabharwal, Ashish and Poovendran, Radha and Clark, Peter and Choi, Yejin. 2025. International Conference on Machine Learning (ICML).
 
 Study association: `not_reported`.
 
@@ -1656,7 +1656,7 @@ Study IDs: `STUDY-4b6356a21c8797c9b41347dc`
 <a id="liu2020logiqa"></a>
 **liu2020logiqa** · LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning
 
-Liu, Jian and Cui, Leyang and Liu, Hanmeng and Huang, Danqing and Wang, Danqing and Zhang, Yue. 2020. Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI).
+Liu, Jian and Cui, Leyang and Liu, Hanmeng and Huang, Danqing and Wang, Danqing and Zhang, Yue. 2020. International Joint Conference on Artificial Intelligence (IJCAI).
 
 Study association: `not_reported`.
 
@@ -1705,7 +1705,7 @@ Study association: `not_reported`.
 <a id="localverify3_36"></a>
 **localverify3_36** · Training Language Models to Use Prolog as a Tool
 
-Niklas Mellgren and Peter Schneider-Kamp and Lukas Galke Poech. 2026. Findings of the Association for Computational Linguistics (ACL).
+Niklas Mellgren and Peter Schneider-Kamp and Lukas Galke Poech. 2026. Findings of the Association for Computational Linguistics: ACL.
 
 Study association: `not_reported`.
 
@@ -1713,20 +1713,6 @@ Study association: `not_reported`.
 **localverify3_40** · CLEVR-POC: Reasoning-Intensive Visual Question Answering in Partially Observable Environments
 
 Savitha Sam Abraham and Marjan Alirezaie and Luc De Raedt. 2024. Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING).
-
-Study association: `not_reported`.
-
-<a id="localverify3_43"></a>
-**localverify3_43** · [CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes](<https://doi.org/10.1145/3808184>)
-
-Zhaoxuan Li and Qionglu Zhang and Hengyuan Liu and Xiaoyan Gu and Xianhui Lu and Hongbo Liu and Bingzheng Wang and Haihui Fan and Ziming Zhao and Rui Zhang and Li Zhou. 2026. Proceedings of the ACM on Software Engineering.
-
-Study association: `not_reported`.
-
-<a id="localverify3_51"></a>
-**localverify3_51** · Automatic assertion generation with LLM for ICS program verification
-
-Kai Yang and Fugao Li and Ting Li and Yingjun Zhang and Limin Sun. 2026. Journal of Systems and Software.
 
 Study association: `not_reported`.
 
@@ -1759,7 +1745,7 @@ Hongliang Lu and Zhonglin Xie and Yaoyu Wu and Can Ren and Yuxuan Chen and Zaiwe
 Study association: `not_reported`.
 
 <a id="lu2026long"></a>
-**lu2026long** · [Long-horizon autoformalization of a core theorem underlying MIP\*=RE](<https://arxiv.org/abs/2609.19814v3>)
+**lu2026long** · [Long-horizon autoformalization of a core theorem underlying MIP\*=RE](<https://arxiv.org/abs/2609.19814>)
 
 Sirui Lu and Ruixuan Deng and Yanqiao Zhu and Zhengfeng Ji. 2026. not\_reported.
 
@@ -1850,9 +1836,9 @@ Simon Meier and Benedikt Schmidt and Cas Cremers and David Basin. 2013. Computer
 Study association: `not_reported`.
 
 <a id="merler2025viplan"></a>
-**merler2025viplan** · [ViPlan: A Benchmark for Visual Planning with Symbolic Predicates and Vision-Language Models](<https://arxiv.org/abs/2505.13180>)
+**merler2025viplan** · [ViPlan: A Benchmark for Visual Planning with Symbolic Predicates and Vision-Language Models](<https://doi.org/10.18653/2026.findings-emnlp.1017>)
 
-Matteo Merler and Nicola Dainese and Minttu Alakuijala and Giovanni Bonetta and Pietro Ferrazzi and Yu Tian and Bernardo Magnini and Pekka Marttinen. 2025. not\_reported.
+Matteo Merler and Nicola Dainese and Minttu Alakuijala and Giovanni Bonetta and Pietro Ferrazzi and Yu Tian and Bernardo Magnini and Pekka Marttinen. 2026. Findings of the Association for Computational Linguistics (EMNLP).
 
 Study IDs: `STUDY-edc629d70df9689f3edba6d3`
 
@@ -1887,7 +1873,7 @@ Study IDs: `STUDY-OCT26-2610.21881`
 <a id="mirzadeh2025gsm"></a>
 **mirzadeh2025gsm** · GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models
 
-Mirzadeh, Iman and Alizadeh, Keivan and Shahrokhi, Hooman and others. 2025. International Conference on Learning Representations (ICLR).
+Mirzadeh, Iman and Alizadeh-Vahid, Keivan and Shahrokhi, Hooman and Tuzel, Oncel and Bengio, Samy and Farajtabar, Mehrdad. 2025. International Conference on Learning Representations (ICLR).
 
 Study association: `not_reported`.
 
@@ -1901,7 +1887,7 @@ Study IDs: `STUDY-9acd9b2b5166d607d654799e`
 <a id="molina2025robot"></a>
 **molina2025robot** · [Robot Situation and Task Awareness Using Large Language Models and Ontologies](<https://doi.org/10.1109/dsn-w65791.2025.00045>)
 
-Vı́ctor A. Molina and Oriol Ruiz-Celada and Raúl Suárez and Jan Rosell and Isiah Zaplana. 2025. 2025 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks Workshops (DSN-W).
+Víctor A. Molina and Oriol Ruiz-Celada and Raúl Suárez and Jan Rosell and Isiah Zaplana. 2025. Annual IEEE/IFIP International Conference on Dependable Systems and Networks Workshops (DSN-W).
 
 Study IDs: `STUDY-405463a5f5b9e15cc45d9270`
 
@@ -1971,7 +1957,7 @@ Study IDs: `STUDY-43892891c17b29ad21cb6b1f`
 <a id="nethercote2007minizinc"></a>
 **nethercote2007minizinc** · MiniZinc: Towards a Standard CP Modelling Language
 
-Nethercote, N. and Stuckey, P. J. and Becket, R. and Brand, S. and Duck, G. J. and Tack, G.. 2007. Principles and Practice of Constraint Programming (CP).
+Nethercote, N. and Stuckey, P. J. and Becket, R. and Brand, S. and Duck, G. J. and Tack, G.. 2007. International Conference on Principles and Practice of Constraint Programming (CP).
 
 Study association: `not_reported`.
 
@@ -1995,13 +1981,6 @@ Study association: `not_reported`.
 Hyunseok Oh and Sam Stern and Youngki Lee and Matthai Philipose. 2026. not\_reported.
 
 Study IDs: `STUDY-13d1b91308bf6e8f584a1c25`
-
-<a id="ohrimenko2009propagation"></a>
-**ohrimenko2009propagation** · Propagation via Lazy Clause Generation
-
-Ohrimenko, Olga and Stuckey, Peter J. and Codish, Michael. 2009. Constraints.
-
-Study association: `not_reported`.
 
 <a id="olausson2023linc"></a>
 **olausson2023linc** · [LINC: A Neurosymbolic Approach for Logical Reasoning by Combining Language Models with First-Order Logic Provers](<https://doi.org/10.18653/v1/2023.emnlp-main.313>)
@@ -2055,14 +2034,14 @@ Study IDs: `STUDY-02caf1e08f5fbed0f8462656`
 <a id="parmar2024logicbench"></a>
 **parmar2024logicbench** · LogicBench: Towards Systematic Evaluation of Logical Reasoning Ability of Large Language Models
 
-Parmar, Mihir and Patel, Nisarg and Varshney, Neeraj and others. 2024. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL).
+Parmar, Mihir and Patel, Nisarg and Varshney, Neeraj and Nakamura, Mutsumi and Luo, Man and Mashetty, Santosh and Mitra, Arindam and Baral, Chitta. 2024. Annual Meeting of the Association for Computational Linguistics (ACL).
 
 Study association: `not_reported`.
 
 <a id="patel2024multilogieval"></a>
 **patel2024multilogieval** · Multi-LogiEval: Towards Evaluating Multi-Step Logical Reasoning Ability of Large Language Models
 
-Patel, Nisarg and Kulkarni, Mohith and Parmar, Mihir and others. 2024. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP).
+Patel, Nisarg and Kulkarni, Mohith and Parmar, Mihir and Budhiraja, Aashna and Nakamura, Mutsumi and Varshney, Neeraj and Baral, Chitta. 2024. Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 Study association: `not_reported`.
 
@@ -2104,7 +2083,7 @@ Study association: `not_reported`.
 <a id="pnueli1998translation"></a>
 **pnueli1998translation** · [Translation Validation](<https://doi.org/10.1007/BFb0054170>)
 
-A. Pnueli and M. Siegel and E. Singerman. 1998. Tools and Algorithms for the Construction and Analysis of Systems.
+A. Pnueli and M. Siegel and E. Singerman. 1998. Tools and Algorithms for the Construction and Analysis of Systems (TACAS).
 
 Study association: `not_reported`.
 
@@ -2151,9 +2130,9 @@ Prud'homme, Charles and Fages, Jean-Guillaume. 2022. Journal of Open Source Soft
 Study association: `not_reported`.
 
 <a id="przybocki2026doublyarxiv"></a>
-**przybocki2026doublyarxiv** · [Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery](<https://arxiv.org/abs/2604.21187v1>)
+**przybocki2026doublyarxiv** · [Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery](<https://doi.org/10.1007/978-3-032-38214-6_18>)
 
-Przybocki, Benjamin and Mackey, John and Heule, Marijn J. H. and Subercaseaux, Bernardo. 2026. not\_reported.
+Przybocki, Benjamin and Mackey, John and Heule, Marijn J. H. and Subercaseaux, Bernardo. 2027. Intelligent Computer Mathematics (CICM).
 
 Study IDs: `STUDY-0d623662a746ef58129af0ea`
 
@@ -2167,7 +2146,7 @@ Study IDs: `STUDY-SEP26-2609.31874`
 <a id="puig2018virtualhome"></a>
 **puig2018virtualhome** · VirtualHome: Simulating Household Activities via Programs
 
-Puig, X. and Ra, K. and Boben, M. and Li, J. and Wang, T. and Fidler, S. and Torralba, A.. 2018. IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+Puig, X. and Ra, K. and Boben, M. and Li, J. and Wang, T. and Fidler, S. and Torralba, A.. 2018. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).
 
 Study association: `not_reported`.
 
@@ -2188,7 +2167,7 @@ Study IDs: `STUDY-33da121c8be5a5b8c3f67c31`
 <a id="ramamonjison2023nl4opt"></a>
 **ramamonjison2023nl4opt** · NL4Opt Competition: Formulating Optimization Problems Based on Their Natural Language Descriptions
 
-Rindranirina Ramamonjison and Timothy T. L. Yu and Raymond Li and Haley Li and Giuseppe Carenini and Bissan Ghaddar and Shiqi He and Mahdi Mostajabdaveh and Amin Banitalebi-Dehkordi and Zirui Zhou and Yong Zhang. 2023. Advances in Neural Information Processing Systems, Competitions Track (NeurIPS).
+Rindranirina Ramamonjison and Timothy T. L. Yu and Raymond Li and Haley Li and Giuseppe Carenini and Bissan Ghaddar and Shiqi He and Mahdi Mostajabdaveh and Amin Banitalebi-Dehkordi and Zirui Zhou and Yong Zhang. 2023. Advances in Neural Information Processing Systems (NeurIPS), Competitions Track.
 
 Study association: `not_reported`.
 
@@ -2227,13 +2206,6 @@ Rethlefsen, Melissa L. and Kirtley, Shona and Waffenschmidt, Siw and Ayala, Ana 
 
 Study association: `not_reported`.
 
-<a id="richter2025beyond"></a>
-**richter2025beyond** · [Beyond Postconditions: Can Large Language Models infer Formal Contracts for Automatic Software Verification?](<https://arxiv.org/abs/2510.12702>)
-
-Cedric Richter and Heike Wehrheim. 2025. not\_reported.
-
-Study IDs: `STUDY-9a63a8d6bab5d5e1ac56f22f`
-
 <a id="robinson1965machine"></a>
 **robinson1965machine** · A Machine-Oriented Logic Based on the Resolution Principle
 
@@ -2249,7 +2221,7 @@ Paul Röttger and Hannah Rose Kirk and Bertie Vidgen and Giuseppe Attanasio and 
 Study association: `not_reported`.
 
 <a id="saccon2025combining"></a>
-**saccon2025combining** · [Combining Large Language Models and Symbolic Reasoning for Multi-Robot Temporal Planning through Explainable Knowledge Bases](<https://arxiv.org/abs/2502.19135v2>)
+**saccon2025combining** · [Combining Large Language Models and Symbolic Reasoning for Multi-Robot Temporal Planning through Explainable Knowledge Bases](<https://arxiv.org/abs/2502.19135>)
 
 Enrico Saccon and Matteo Saveriano and Edoardo Lamon and Luigi Palopoli and Marco Roveri. 2025. not\_reported.
 
@@ -2284,9 +2256,9 @@ Schrader, Timo Pierre and Lange, Lukas and Kaminski, Tobias and Razniewski, Simo
 Study IDs: `STUDY-08d05a53e4aca0137ed9bdaa`
 
 <a id="shao2024chinatravel"></a>
-**shao2024chinatravel** · [ChinaTravel: A Real-World Benchmark for Language Agents in Chinese Travel Planning.](<https://arxiv.org/abs/2412.13682>)
+**shao2024chinatravel** · [ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents](<https://arxiv.org/abs/2412.13682>)
 
-Jie-Jing Shao and Xiao-Wen Yang and Bo-Wen Zhang and Baizhi Chen and Wen-Da Wei and Guohao Cai and Zhenhua Dong and Lan-Zhe Guo and Yu-feng Li. 2024. not\_reported.
+Jie-Jing Shao and Bo-Wen Zhang and Xiao-Wen Yang and Baizhi Chen and Si-Yu Han and Jinghao Pang and Wen-Da Wei and Guohao Cai and Zhenhua Dong and Lan-Zhe Guo and Li, Yu-Feng. 2026. International Conference on Learning Representations (ICLR).
 
 Study IDs: `STUDY-6481f4ddfe7ed3f7b101bc4f`
 
@@ -2335,14 +2307,14 @@ Study association: `not_reported`.
 <a id="silva2025inferring"></a>
 **silva2025inferring** · [Inferring multiple helper Dafny assertions with LLMs](<https://arxiv.org/abs/2511.00125>)
 
-Álvaro Silva and Alexandra Mendes and Ruben Martins. 2025. not\_reported.
+Silva, Álvaro and Alexandra Mendes and Ruben Martins. 2025. not\_reported.
 
 Study IDs: `STUDY-7c46e40574732c551b70e53b`
 
 <a id="silva2026proofpulse"></a>
 **silva2026proofpulse** · [ProofPulse: Interactive Proof Coverage Analysis for Dafny](<https://arxiv.org/abs/2608.30818>)
 
-Álvaro F. Silva and Ruben Martins and Alexandra Mendes. 2026. not\_reported.
+Silva, Álvaro F. and Ruben Martins and Alexandra Mendes. 2026. not\_reported.
 
 Study IDs: `STUDY-SEP26-2608.30818`
 
@@ -2419,7 +2391,7 @@ Study IDs: `STUDY-1ca3ab314b174df940bbcc87`
 <a id="suzgun2023challenging"></a>
 **suzgun2023challenging** · Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
 
-Suzgun, Mirac and Scales, Nathan and Schärli, Nathanael and others. 2023. Findings of the Association for Computational Linguistics 2023 (ACL).
+Suzgun, Mirac and Scales, Nathan and Schärli, Nathanael and others. 2023. Findings of the Association for Computational Linguistics: ACL.
 
 Study association: `not_reported`.
 
@@ -2454,7 +2426,7 @@ Study IDs: `STUDY-345c891c3c552860c47d5de2`
 <a id="tafjord2021proofwriter"></a>
 **tafjord2021proofwriter** · ProofWriter: Generating Implications, Proofs, and Abductive Statements over Natural Language
 
-Tafjord, Oyvind and Dalvi, Bhavana and Clark, Peter. 2021. Findings of the Association for Computational Linguistics (ACL-IJCNLP).
+Tafjord, Oyvind and Dalvi, Bhavana and Clark, Peter. 2021. Findings of the Association for Computational Linguistics: ACL-IJCNLP.
 
 Study association: `not_reported`.
 
@@ -2475,7 +2447,7 @@ Study IDs: `STUDY-d6ff245c835dfd3d8af159e8`
 <a id="tantakoun2025llms"></a>
 **tantakoun2025llms** · LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models
 
-Tantakoun, Marcus and Muise, Christian and Zhu, Xiaodan. 2025. Findings of the Association for Computational Linguistics 2025 (ACL).
+Tantakoun, Marcus and Muise, Christian and Zhu, Xiaodan. 2025. Findings of the Association for Computational Linguistics: ACL.
 
 Study association: `not_reported`.
 
@@ -2517,7 +2489,7 @@ Study IDs: `STUDY-87c97d7512b0122f0742cc53`
 <a id="taxexp20261006a156"></a>
 **taxexp20261006a156** · [NSF-CoT: Neuro-Symbolic Formal Verification of Chain-of-Thought Faithfulness in Contextual Question Answering](<https://doi.org/10.18653/v1/2026.findings-acl.516>)
 
-Vishal Pramanik and Maisha Maliha and Nathaniel D. Bastian and Alvaro Velasquez and Susmit Jha and Sumit Kumar Jha. 2026. Findings of the Association for Computational Linguistics (ACL).
+Vishal Pramanik and Maisha Maliha and Nathaniel D. Bastian and Alvaro Velasquez and Susmit Jha and Sumit Kumar Jha. 2026. Findings of the Association for Computational Linguistics: ACL.
 
 Study IDs: `STUDY-55b0bab62963265261dbfa87`
 
@@ -2538,7 +2510,7 @@ Study IDs: `STUDY-adca60971ad1c804b30888f9`
 <a id="taxexp20261006a166"></a>
 **taxexp20261006a166** · [PrefRAG: Correcting Semantic Errors in Auto-Formalization for Logical Reasoning with Program Preference RAG](<https://doi.org/10.18653/v1/2026.findings-acl.795>)
 
-Yuyin Zhou and Yongmei Liu. 2026. Findings of the Association for Computational Linguistics (ACL).
+Yuyin Zhou and Yongmei Liu. 2026. Findings of the Association for Computational Linguistics: ACL.
 
 Study IDs: `STUDY-05e48c4108967648065f13a8`
 
@@ -2601,7 +2573,7 @@ Study IDs: `STUDY-3d34db079c6804f415319450`
 <a id="taxexp20261006a220"></a>
 **taxexp20261006a220** · [MENTOR: Fixing introductory programming assignments with formula-based fault localization and LLM-driven program repair](<https://doi.org/10.1016/j.jss.2025.112690>)
 
-Pedro Orvalho and Mikoláš Janota and Vasco Manquinho. 2026. The Journal of Systems and Software.
+Pedro Orvalho and Mikoláš Janota and Vasco Manquinho. 2026. Journal of Systems and Software.
 
 Study IDs: `STUDY-0df22b37a9a58e70d65b321c`
 
@@ -2657,14 +2629,14 @@ Study IDs: `STUDY-8548d836fd589763b69ec3bf`
 <a id="taxonomya0502025"></a>
 **taxonomya0502025** · [LTLCodeGen: Code Generation of Syntactically Correct Temporal Logic for Robot Task Planning](<https://doi.org/10.1109/iros60139.2025.11246351>)
 
-Behrad Rabiei and Mahesh Kumar A.R. and Zhirui Dai and Surya L.S.R. Pilla and Qiyue Dong and Nikolay Atanasov. 2025. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).
+Behrad Rabiei and Kumar A. R., Mahesh and Zhirui Dai and Surya L. S. R. Pilla and Qiyue Dong and Nikolay Atanasov. 2025. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).
 
 Study IDs: `STUDY-36d082ff124aac91f69078ff`
 
 <a id="taxonomya0512025"></a>
 **taxonomya0512025** · [LTRAG: Enhancing Autoformalization and Self-refinement for Logical Reasoning with Thought-Guided RAG](<https://doi.org/10.18653/v1/2025.findings-acl.126>)
 
-Ruikang Hu and Shaoyu Lin and Yeliang Xiu and Yongmei Liu. 2025. Findings of the Association for Computational Linguistics (ACL).
+Ruikang Hu and Shaoyu Lin and Yeliang Xiu and Yongmei Liu. 2025. Findings of the Association for Computational Linguistics: ACL.
 
 Study IDs: `STUDY-b2764309b743aa0e64004783`
 
@@ -2688,13 +2660,6 @@ Study IDs: `STUDY-17275f58b91fef6845e072ee`
 Chi Zhang and Jiajun Song and Siyu Li and Yitao Liang and Yuxi Ma and Wei Wang and Yixin Zhu and Song-Chun Zhu. 2026. Nature Machine Intelligence.
 
 Study IDs: `STUDY-2ecc23c28ef0113a6e98aeea`
-
-<a id="taxonomya0622025"></a>
-**taxonomya0622025** · [ReasonAlign: A Prompt-Based Framework for Zero-Shot Schema Alignment Across Data Sources](<https://doi.org/10.1109/bigdata66926.2025.11401798>)
-
-Jiutao Zhou and Chenyu Zhang and Peirong Ma and Weiguang Qu and Masaru Kitsuregawa and Yanhui Gu. 2025. IEEE International Conference on Big Data (Big Data).
-
-Study IDs: `STUDY-d0bcaf5b1eb2664110e93934`
 
 <a id="taxonomya0682025"></a>
 **taxonomya0682025** · [System-1.x: Learning to Balance Fast and Slow Planning with Language Models](<https://www.scopus.com/pages/publications/105010273439?origin=resultslist>)
@@ -2780,10 +2745,17 @@ Felipe Toledo and Sebastian Elbaum and Divya Gopinath and Ramneet Kaur and Ravi 
 
 Study IDs: `STUDY-1dede68dd93f66e378f552b3`
 
+<a id="trivedi2024appworld"></a>
+**trivedi2024appworld** · AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents
+
+Trivedi, H. and Khot, T. and Hartmann, M. and Manku, R. and Dong, V. and Li, E. and Gupta, S. and Sabharwal, A. and Balasubramanian, N.. 2024. Annual Meeting of the Association for Computational Linguistics (ACL).
+
+Study association: `not_reported`.
+
 <a id="tsoukalas2024putnambench"></a>
 **tsoukalas2024putnambench** · PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition
 
-Tsoukalas, G. and Lee, J. and Jennings, J. and Xin, J. and Ding, M. and Jennings, M. and Thakur, A. and Chaudhuri, S.. 2024. Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS).
+Tsoukalas, G. and Lee, J. and Jennings, J. and Xin, J. and Ding, M. and Jennings, M. and Thakur, A. and Chaudhuri, S.. 2024. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study association: `not_reported`.
 
@@ -2804,7 +2776,7 @@ Study IDs: `STUDY-OCT26-2610.22568`
 <a id="valmeekam2023planbench"></a>
 **valmeekam2023planbench** · PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change
 
-Karthik Valmeekam and Matthew Marquez and Alberto Olmo and Sarath Sreedharan and Subbarao Kambhampati. 2023. Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS).
+Karthik Valmeekam and Matthew Marquez and Alberto Olmo and Sarath Sreedharan and Subbarao Kambhampati. 2023. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study association: `not_reported`.
 
@@ -2839,7 +2811,7 @@ Study IDs: `STUDY-SEP26-2609.05221`
 <a id="wang2022supernaturalinstructions"></a>
 **wang2022supernaturalinstructions** · [Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks](<https://arxiv.org/abs/2204.07705>)
 
-Yizhong Wang and Swaroop Mishra and Pegah Alipoormolabashi and Yeganeh Kordi and Amirreza Mirzaei and others. 2022. Conference on Empirical Methods in Natural Language Processing (EMNLP).
+Yizhong Wang and Swaroop Mishra and Pegah Alipoormolabashi and Yeganeh Kordi and Amirreza Mirzaei and Atharva Naik and Arjun Ashok and Arut Selvan Dhanasekaran and Anjana Arunkumar and David Stap and Eshaan Pathak and Giannis Karamanolakis and Haizhi Lai and Ishan Purohit and Ishani Mondal and Jacob Anderson and Kirby Kuznia and Krima Doshi and Kuntal Kumar Pal and Maitreya Patel and Mehrad Moradshahi and Mihir Parmar and Mirali Purohit and Neeraj Varshney and Phani Rohitha Kaza and Pulkit Verma and Ravsehaj Singh Puri and Rushang Karia and Savan Doshi and Shailaja Keyur Sampat and Siddhartha Mishra and Sujan Reddy A and Sumanta Patro and Tanay Dixit and Xudong Shen. 2022. Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 Study association: `not_reported`.
 
@@ -2921,9 +2893,9 @@ Ke Weng and Lun Du and Sirui Li and Wangyue Lu and Haozhe Sun and Hengyu Liu and
 Study association: `not_reported`.
 
 <a id="white2025livebench"></a>
-**white2025livebench** · LiveBench: A Challenging, Contamination-Free LLM Benchmark
+**white2025livebench** · LiveBench: A Challenging, Contamination-Limited LLM Benchmark
 
-White, Colin and Dooley, Samuel and Roberts, Manley and others. 2025. International Conference on Learning Representations (ICLR).
+White, Colin and Dooley, Samuel and Roberts, Manley and Pal, Arka and Feuer, Benjamin and Jain, Siddhartha and Shwartz-Ziv, Ravid and Jain, Neel and Saifullah, Khalid and Dey, Sreemanti and Shubh-Agrawal and Sandha, Sandeep and Naidu, Siddartha and Hegde, Chinmay and LeCun, Yann and Goldstein, Tom and Neiswanger, Willie and Goldblum, Micah. 2025. International Conference on Learning Representations (ICLR).
 
 Study association: `not_reported`.
 
@@ -3014,7 +2986,7 @@ Study association: `not_reported`.
 <a id="xie2024travelplanner"></a>
 **xie2024travelplanner** · TravelPlanner: A Benchmark for Real-World Planning with Language Agents
 
-Xie, Jian and Zhang, Kai and Chen, Jiangjie and Zhu, Tinghui and Lou, Renze and Tian, Yuandong and Xiao, Yanghua and Su, Yu. 2024. Proceedings of the International Conference on Machine Learning (ICML).
+Xie, Jian and Zhang, Kai and Chen, Jiangjie and Zhu, Tinghui and Lou, Renze and Tian, Yuandong and Xiao, Yanghua and Su, Yu. 2024. International Conference on Machine Learning (ICML).
 
 Study association: `not_reported`.
 
@@ -3068,9 +3040,9 @@ Yutong Xin and Qiaochu Chen and Greg Durrett and Işil Dillig. 2026. not\_report
 Study IDs: `STUDY-79740bdfc4f349f42478ef92`
 
 <a id="xiong2025symplanner"></a>
-**xiong2025symplanner** · [Deliberate Planning in Language Models with Symbolic Representation](<https://arxiv.org/abs/2505.01479v3>)
+**xiong2025symplanner** · [Deliberate Planning in Language Models with Symbolic Representation](<https://arxiv.org/abs/2505.01479>)
 
-Siheng Xiong and Zhangding Liu and Jieyu Zhou and Yusen Su. 2025. not\_reported.
+Siheng Xiong and Zhangding Liu and Jieyu Zhou and Yusen Su. 2025. Advances in Cognitive Systems.
 
 Study IDs: `STUDY-4d81eb1c2d7eb88da3a89459`
 
@@ -3133,14 +3105,14 @@ Study IDs: `STUDY-031439910cb00f69b1450730`
 <a id="yang2023coupling"></a>
 **yang2023coupling** · [Coupling Large Language Models with Logic Programming for Robust and General Reasoning from Text](<https://doi.org/10.18653/v1/2023.findings-acl.321>)
 
-Yang, Zhun and Ishay, Adam and Lee, Joohyung. 2023. Findings of the Association for Computational Linguistics (ACL).
+Yang, Zhun and Ishay, Adam and Lee, Joohyung. 2023. Findings of the Association for Computational Linguistics: ACL.
 
 Study IDs: `STUDY-05845ed7de18b842303bad7d`
 
 <a id="yang2023leandojo"></a>
 **yang2023leandojo** · [LeanDojo: Theorem Proving with Retrieval-Augmented Language Models](<https://www.scopus.com/pages/publications/85187392761?origin=resultslist>)
 
-Yang, Kaiyu and Swope, Aidan M. and Gu, Alex and Chalamala, Rahul and Song, Peiyang and Yu, Shixing and Godil, Saad and Prenger, Ryan and Anandkumar, Anima. 2023. Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS).
+Yang, Kaiyu and Swope, Aidan M. and Gu, Alex and Chalamala, Rahul and Song, Peiyang and Yu, Shixing and Godil, Saad and Prenger, Ryan and Anandkumar, Anima. 2023. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study IDs: `STUDY-798714057f08ed73677859c8`
 
@@ -3236,9 +3208,9 @@ Weichen Winston Yin and Jacob M. Taylor and Dirk R. Englund and Frank H. L. Kopp
 Study IDs: `STUDY-SEP26-2609.05157`
 
 <a id="ying2024lean"></a>
-**ying2024lean** · [Lean Workbook: A Large-Scale Lean Problem Set Formalized from Natural Language Math Problems](<https://arxiv.org/abs/2406.03847>)
+**ying2024lean** · [Lean Workbook: A Large-Scale Lean Problem Set Formalized from Natural Language Math Problems](<https://www.scopus.com/pages/publications/105000509336?origin=resultslist>)
 
-Ying, Huaiyuan and Wu, Zijian and Geng, Yihan and others. 2024. not\_reported.
+Ying, Huaiyuan and Wu, Zijian and Geng, Yihan and Wang, Jiayu and Lin, Dahua and Chen, Kai. 2024. Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track.
 
 Study IDs: `STUDY-52b9f9383c2924906e1899a2`
 
@@ -3305,6 +3277,13 @@ Simon Sinong Zhan and Philip Wang and Justin Liu and Yiyan Peng and Yiqi Lyu and
 
 Study IDs: `STUDY-c817fb66a3e63e58c4fe0aac`
 
+<a id="zhang2022pythonbycontract"></a>
+**zhang2022pythonbycontract** · Python-by-Contract Dataset
+
+Zhang, Jiyang and Ristin, Marko and Schanely, Phillip and Van De Venn, Hans Wernher and Gligoric, Milos. 2022. ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE).
+
+Study association: `not_reported`.
+
 <a id="zhang2024agentsafetybench"></a>
 **zhang2024agentsafetybench** · [Agent-SafetyBench: Evaluating the Safety of LLM Agents](<https://arxiv.org/abs/2412.14470>)
 
@@ -3322,14 +3301,14 @@ Study IDs: `STUDY-2957ef293342bb10c1a118e5`
 <a id="zhang2025autoformalization"></a>
 **zhang2025autoformalization** · [Autoformalization in the Wild: Assessing LLMs on Real-World Mathematical Definitions](<https://doi.org/10.18653/v1/2025.emnlp-main.90>)
 
-Lan Zhang and Marco Valentino and Andre Freitas. 2025. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP).
+Lan Zhang and Marco Valentino and Andre Freitas. 2025. Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 Study IDs: `STUDY-bdf6923f54430dbb77cdd054`
 
 <a id="zhang2025building"></a>
 **zhang2025building** · [Building A Proof-Oriented Programmer That Is 64% Better Than GPT-4o Under Data Scarcity](<https://doi.org/10.18653/v1/2025.findings-acl.1186>)
 
-Dylan Zhang and Justin Wang and Tianran Sun. 2025. Findings of the Association for Computational Linguistics (ACL).
+Dylan Zhang and Justin Wang and Tianran Sun. 2025. Findings of the Association for Computational Linguistics: ACL.
 
 Study IDs: `STUDY-002cc9da69ce730f0d401bff`, `STUDY-a726f4f56350970ac320592f`
 
@@ -3410,13 +3389,6 @@ Ruiqing Zhao and Rui Liu and Yuan Zuo and Huarong Zhang and Xiao Han and Junjie 
 
 Study IDs: `STUDY-SEP26-2609.22987`
 
-<a id="zhao2026rgdt"></a>
-**zhao2026rgdt** · [RGDT-Bench: Benchmarking LLM Reasoning for Rule-Governed Decisions and Their Justifications](<https://arxiv.org/abs/2609.34455>)
-
-Jianpeng Zhao and Haihua Xu and Haoyang Zhang and Shuang Qian and Yixiang Tang and Xintao Wang and Kun Sun and Pei Wu and Shuhan Zhong and Pengyang Wang. 2026. not\_reported.
-
-Study IDs: `STUDY-SEP26-2609.34455`
-
 <a id="zhao2026satquest"></a>
 **zhao2026satquest** · [SATQuest: A Verifier for Logical Reasoning Evaluation and Reinforcement Fine-Tuning of LLMs](<https://doi.org/10.18653/v1/2026.acl-long.96>)
 
@@ -3441,7 +3413,7 @@ Study IDs: `STUDY-addf04e9b4126b2a26734c22`
 <a id="zheng2024natural"></a>
 **zheng2024natural** · [NATURAL PLAN: Benchmarking LLMs on Natural Language Planning](<https://arxiv.org/abs/2406.04520>)
 
-Zheng, Huaixiu Steven and Mishra, Swaroop and Zhang, Hugh and others. 2024. not\_reported.
+Zheng, Huaixiu Steven and Mishra, Swaroop and Zhang, Hugh and Chen, Xinyun and Chen, Minmin and Nova, Azade and Hou, Le and Cheng, Heng-Tze and Le, Quoc V. and Chi, Ed H. and Zhou, Denny. 2024. not\_reported.
 
 Study association: `not_reported`.
 
@@ -3455,7 +3427,7 @@ Study association: `not_reported`.
 <a id="zhong2022analytical"></a>
 **zhong2022analytical** · Analytical Reasoning of Text
 
-Wanjun Zhong and Siyuan Wang and Duyu Tang and Zenan Xu and Daya Guo and Yining Chen and Jiahai Wang and Jian Yin and Ming Zhou and Nan Duan. 2022. Findings of the Association for Computational Linguistics (NAACL).
+Wanjun Zhong and Siyuan Wang and Duyu Tang and Zenan Xu and Daya Guo and Yining Chen and Jiahai Wang and Jian Yin and Ming Zhou and Nan Duan. 2022. Findings of the Association for Computational Linguistics: NAACL.
 
 Study association: `not_reported`.
 
@@ -3525,6 +3497,6 @@ Study IDs: `STUDY-1c1ddfb38fba17d45d00c0e3`
 <a id="zuo2025planetarium"></a>
 **zuo2025planetarium** · [Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages](<https://doi.org/10.18653/v1/2025.naacl-long.560>)
 
-Max Zuo and Francisco Piedrahita Velez and Xiaochen Li and Michael L. Littman and Stephen H. Bach. 2025. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL).
+Max Zuo and Francisco Piedrahita Velez and Xiaochen Li and Michael L. Littman and Stephen H. Bach. 2025. Conference of the North American Chapter of the Association for Computational Linguistics (NAACL).
 
 Study association: `not_reported`.

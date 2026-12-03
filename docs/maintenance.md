@@ -25,9 +25,9 @@ The CSV and readable lists reproduce the released metadata. Automated checks ver
 
 ## Paper links and fixed snapshots
 
-Store verified paper destinations in [`manuscript/links.json`](../manuscript/links.json), using `not_reported` until an actual URL exists. Regeneration updates the homepage and manuscript page together. Add the formal paper citation when it becomes public.
+Store verified paper destinations in [`manuscript/links.json`](../manuscript/links.json), using `not_reported` until an actual URL exists. The single **Paper** entry uses `doi_url` first, then `pdf_url`; when both are missing, it displays the unlinked placeholder **Paper · coming soon**. The project homepage, repository README, and manuscript reading guide do not use `arxiv_url` for this entry. Regeneration updates these views together. Add the formal paper citation when it becomes public; do not upload the manuscript PDF as part of routine companion maintenance.
 
-A tagged snapshot is useful alongside an arXiv posting, formal publication, or a specifically cited dataset. It is optional for ordinary maintenance. Keep existing tags and releases unchanged. `data/snapshot.json` and the version in `CITATION.cff` identify the retained data snapshot; routine presentation edits are identified by their commits. When a new data snapshot is needed, update its counts, dates, citation metadata and change notes consistently.
+A tagged snapshot is useful alongside a public paper, formal publication, or a specifically cited dataset. It is optional for ordinary maintenance. Keep existing tags and releases unchanged. `data/snapshot.json` and the version in `CITATION.cff` identify the retained data snapshot; routine presentation edits are identified by their commits. When a new data snapshot is needed, update its counts, dates, citation metadata and change notes consistently.
 
 ## Project homepage
 

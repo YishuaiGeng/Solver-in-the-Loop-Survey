@@ -38,6 +38,7 @@ How do large language models use symbolic solvers, and what can a solver result 
 
 | Looking for | Open |
 | --- | --- |
+| Manuscript sections and companion materials | [Reading guide](manuscript/README.md) |
 | Included studies and metadata | [Study catalogue](papers/catalogue.md) · [CSV](data/papers.csv) · [JSON](data/papers.json) · [Data dictionary](data/schema.md) |
 | A named method or cited paper | [Method index](docs/method-index.md) · [@REFERENCES@ manuscript references](references/README.md) · [BibTeX](references/references.bib) |
 | Evaluation tasks and benchmark resources | [Benchmark guide](analysis/benchmarks.md) · [Analysis downloads](analysis/README.md#downloads-and-coverage) |

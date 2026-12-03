@@ -28,39 +28,60 @@ def figures():
     return [(number, name, f"assets/{path}") for number, name, path in rows]
 
 
+def figure_slides(captions):
+    groups = {}
+    for number, name, path in figures():
+        groups.setdefault(number.split("(", 1)[0], []).append((number, name, path))
+    slides = []
+    for index, (number, panels) in enumerate(groups.items()):
+        artwork = []
+        for panel_number, name, path in panels:
+            artwork.append(
+                f'<a href="{path}"><img src="{path}" '
+                f'alt="Figure {panel_number}: {escape(name)}" '
+                f'loading="{"eager" if index == 0 else "lazy"}"></a>'
+            )
+        if len(panels) > 1:
+            artwork = ['<div class="figure-panels">' + ''.join(
+                f'<div class="figure-panel">{image}'
+                f'<p class="panel-label">{escape(panel_number[len(number):])} '
+                f'{escape(name)}</p></div>'
+                for image, (panel_number, name, _) in zip(artwork, panels)
+            ) + '</div>']
+        slides.append(
+            f'<figure class="slide" aria-roledescription="slide" aria-label="Figure {number}">'
+            + ''.join(artwork)
+            + f'<figcaption><strong>Figure {number}.</strong> '
+              f'{escape(captions[number])}</figcaption></figure>'
+        )
+    return "\n          ".join(slides)
+
+
 def make_index():
     snapshot = load("data/snapshot.json")
     manuscript = load("manuscript/links.json")
     start = date.fromisoformat(snapshot["eligibility_start"]).strftime("%B %Y")
     end = date.fromisoformat(snapshot["eligibility_end"]).strftime("%B %Y")
-    links = [
-        f'<a class="button" href="{escape(manuscript[key])}">{label}</a>'
-        for key, label in (
-            ("arxiv_url", "arXiv"),
-            ("pdf_url", "Paper PDF"),
-            ("doi_url", "Publication"),
-        )
-        if manuscript[key] != "not_reported"
-    ]
-    if manuscript["arxiv_url"] == "not_reported":
-        links.insert(0, '<span class="button pending" aria-disabled="true">arXiv · coming soon</span>')
+    paper_url = next(
+        (manuscript[key] for key in ("doi_url", "pdf_url") if manuscript[key] != "not_reported"),
+        None,
+    )
+    paper_link = (
+        f'<a class="button" href="{escape(paper_url)}">Paper</a>'
+        if paper_url
+        else '<span class="button pending" aria-disabled="true">Paper · coming soon</span>'
+    )
 
     citation = (ROOT / "README.md").read_text(encoding="utf-8").split("```bibtex\n", 1)[1]
     bibtex = citation.split("\n```", 1)[0]
     captions = load("site/captions.json")
-    slides = "\n          ".join(
-        f'<figure class="slide" aria-roledescription="slide" aria-label="Figure {number}">'
-        f'<a href="{path}"><img src="{path}" alt="Figure {number}: {escape(name)}" '
-        f'loading="{"eager" if index == 0 else "lazy"}"></a>'
-        f'<figcaption><strong>Figure {number}.</strong> {escape(captions[number])}</figcaption></figure>'
-        for index, (number, name, path) in enumerate(figures())
-    )
+    slides = figure_slides(captions)
     template = Template((ROOT / "site/index.html").read_text(encoding="utf-8"))
     return template.substitute(
         repository=REPOSITORY,
         study_count=f'{snapshot["studies"]:,}',
         coverage=f"{start}–{end}",
-        paper_links="\n          ".join(links),
+        paper_links=paper_link,
         role_links="\n        ".join(
             f'<a class="role-card" href="{REPOSITORY}/blob/main/papers/roles/{slug}.md">'
             f'<span class="role-code">{code}</span><strong>{escape(name)}</strong>'

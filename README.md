@@ -12,7 +12,7 @@
 
 **1,459 studies · January 2020–October 2026**
 
-[Project homepage](https://yishuaigeng.github.io/Solver-in-the-Loop-Survey/) · [Manuscript](manuscript/README.md) · [Classified papers](papers/README.md) · [Full catalogue](papers/catalogue.md) · [Citation](#citation)
+[Project homepage](https://yishuaigeng.github.io/Solver-in-the-Loop-Survey/) · Paper · coming soon · [Classified papers](papers/README.md) · [Full catalogue](papers/catalogue.md) · [Citation](#citation)
 
 </div>
 
@@ -38,8 +38,9 @@ How do large language models use symbolic solvers, and what can a solver result 
 
 | Looking for | Open |
 | --- | --- |
+| Manuscript sections and companion materials | [Reading guide](manuscript/README.md) |
 | Included studies and metadata | [Study catalogue](papers/catalogue.md) · [CSV](data/papers.csv) · [JSON](data/papers.json) · [Data dictionary](data/schema.md) |
-| A named method or cited paper | [Method index](docs/method-index.md) · [503 manuscript references](references/README.md) · [BibTeX](references/references.bib) |
+| A named method or cited paper | [Method index](docs/method-index.md) · [499 manuscript references](references/README.md) · [BibTeX](references/references.bib) |
 | Evaluation tasks and benchmark resources | [Benchmark guide](analysis/benchmarks.md) · [Analysis downloads](analysis/README.md#downloads-and-coverage) |
 | Search scope and study selection | [Review methodology](docs/methodology.md) · [Screening and selection counts](docs/review-flow.md) · [Snapshot metadata](data/snapshot.json) |
 | Artwork from the manuscript | [All figures in manuscript order](assets/README.md) |

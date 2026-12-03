@@ -213,7 +213,7 @@
     "role": "Symbolic Solving",
     "grouping_axis": "delegated task",
     "direction": "Constraint Satisfaction and Optimization",
-    "method": "SatLM",
+    "method": "SATLM",
     "bibtex_key": "ye2023satlm",
     "study_id": "STUDY-fa98957010ae78b04af26f1a",
     "report_id": "RPT-190528f0e92efd0c924e3d07",
@@ -257,16 +257,6 @@
     "bibtex_key": "shi2025constraintllm",
     "study_id": "STUDY-322915a72846617a9a3ad436",
     "report_id": "RPT-46377b34e2544cff274cb274",
-    "label_type": "original_paper_name"
-  },
-  {
-    "role": "Symbolic Solving",
-    "grouping_axis": "delegated task",
-    "direction": "Constraint Satisfaction and Optimization",
-    "method": "ReasonAlign",
-    "bibtex_key": "taxonomya0622025",
-    "study_id": "STUDY-d0bcaf5b1eb2664110e93934",
-    "report_id": "RPT-04c9ac67cbc0ea34b0ee281d",
     "label_type": "original_paper_name"
   },
   {
@@ -327,16 +317,6 @@
     "bibtex_key": "taxonomya0342026",
     "study_id": "STUDY-bd5c042be07c3bbe534b136a",
     "report_id": "RPT-175957b9c87a50ed8da79dd4",
-    "label_type": "original_paper_name"
-  },
-  {
-    "role": "Symbolic Solving",
-    "grouping_axis": "delegated task",
-    "direction": "Constraint Satisfaction and Optimization",
-    "method": "HornCraft",
-    "bibtex_key": "jiang2026llm",
-    "study_id": "STUDY-OCT26-2610.23771",
-    "report_id": "OCT26-ARXIV-2610.23771",
     "label_type": "original_paper_name"
   },
   {
@@ -1163,6 +1143,16 @@
     "role": "Diagnosis and Repair",
     "grouping_axis": "revised object",
     "direction": "Representation Repair",
+    "method": "MaxSAT feedback",
+    "bibtex_key": "orvalho2026maxsat",
+    "study_id": "STUDY-4704bd44a7efd3cbb662ce3a",
+    "report_id": "RPT-8c25179721e169a80fd03bcf",
+    "label_type": "author_designated_method_name"
+  },
+  {
+    "role": "Diagnosis and Repair",
+    "grouping_axis": "revised object",
+    "direction": "Representation Repair",
     "method": "Logic-LM++",
     "bibtex_key": "kirtania2024logiclmpp",
     "study_id": "STUDY-bd25cd82d1b2187aa753d0b1",
@@ -1493,6 +1483,16 @@
     "role": "Diagnosis and Repair",
     "grouping_axis": "revised object",
     "direction": "Plan and Action Repair",
+    "method": "CEGIS planning",
+    "bibtex_key": "jha2023cegisplanning",
+    "study_id": "STUDY-4274bf5e0123522b14b0d921",
+    "report_id": "RPT-74b9fdf1556b50ee4930e443",
+    "label_type": "author_designated_method_name"
+  },
+  {
+    "role": "Diagnosis and Repair",
+    "grouping_axis": "revised object",
+    "direction": "Plan and Action Repair",
     "method": "PanelShield",
     "bibtex_key": "xin2026panelshield",
     "study_id": "STUDY-09e91914fb2e85f3b3bff67d",
@@ -1533,7 +1533,7 @@
     "role": "Search Control",
     "grouping_axis": "search intervention",
     "direction": "Generation Constraints",
-    "method": "LogicGuide",
+    "method": "LOGICGUIDE",
     "bibtex_key": "poesia2023certified",
     "study_id": "STUDY-091b6d350b2808f25320cbb1",
     "report_id": "RPT-1d31bdf56a12a35bc322e80e",
@@ -1767,6 +1767,16 @@
     "bibtex_key": "lv2026smtguided",
     "study_id": "STUDY-aa918f80fdd53af2092194ae",
     "report_id": "RPT-b32066f278fa8011b28404a4",
+    "label_type": "original_paper_name"
+  },
+  {
+    "role": "Search Control",
+    "grouping_axis": "search intervention",
+    "direction": "Expansion and Backtracking",
+    "method": "HornCraft",
+    "bibtex_key": "jiang2026llm",
+    "study_id": "STUDY-OCT26-2610.23771",
+    "report_id": "OCT26-ARXIV-2610.23771",
     "label_type": "original_paper_name"
   },
   {
@@ -2028,6 +2038,16 @@
     "study_id": "STUDY-2046b20d930925be03699ebb",
     "report_id": "RPT-ad7d3659931fbf6d77e5a3c2",
     "label_type": "original_paper_name"
+  },
+  {
+    "role": "Learning Supervision",
+    "grouping_axis": "training procedure",
+    "direction": "Reward Construction",
+    "method": "Process-verified RL",
+    "bibtex_key": "kim2026processverified",
+    "study_id": "STUDY-200007b97b1a54c7341367dc",
+    "report_id": "RPT-0bfd8f33cdceb31a4b15bd4f",
+    "label_type": "author_designated_method_name"
   },
   {
     "role": "Learning Supervision",

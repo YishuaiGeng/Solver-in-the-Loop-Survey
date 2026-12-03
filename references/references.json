@@ -46,7 +46,7 @@
     "title": "OptiMUS: Scalable Optimization Modeling with (MI)LP Solvers and Large Language Models",
     "authors": "AhmadiTeshnizi, Ali and Gao, Wenzhi and Udell, Madeleine",
     "year": "2024",
-    "venue": "Proceedings of the International Conference on Machine Learning (ICML)",
+    "venue": "International Conference on Machine Learning (ICML)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -576,7 +576,7 @@
     "title": "RTPbench: A Natural Language to Temporal Logic Translation Benchmark for Multi Robot Heterogeneous Task Planning",
     "authors": "Baiheng Cao and Yaonan Wang and Yijia Zhang and Bo Ouyang",
     "year": "2024",
-    "venue": "2024 IEEE International Conference on Unmanned Systems (ICUS)",
+    "venue": "IEEE International Conference on Unmanned Systems (ICUS)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -645,7 +645,7 @@
   {
     "key": "chen2021humaneval",
     "title": "Evaluating Large Language Models Trained on Code",
-    "authors": "Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and others",
+    "authors": "Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and Jared Kaplan and Harri Edwards and Yuri Burda and Nicholas Joseph and Greg Brockman and Alex Ray and Raul Puri and Gretchen Krueger and Michael Petrov and Heidy Khlaaf and Girish Sastry and Pamela Mishkin and Brooke Chan and Scott Gray and Nick Ryder and Mikhail Pavlov and Alethea Power and Lukasz Kaiser and Mohammad Bavarian and Clemens Winter and Philippe Tillet and Felipe Petroski Such and Dave Cummings and Matthias Plappert and Fotios Chantzis and Elizabeth Barnes and Ariel Herbert-Voss and William Hebgen Guss and Alex Nichol and Alex Paino and Nikolas Tezak and Jie Tang and Igor Babuschkin and Suchir Balaji and Shantanu Jain and William Saunders and Christopher Hesse and Andrew N. Carr and Jan Leike and Josh Achiam and Vedant Misra and Evan Morikawa and Alec Radford and Matthew Knight and Miles Brundage and Mira Murati and Katie Mayer and Peter Welinder and Bob McGrew and Dario Amodei and Sam McCandlish and Ilya Sutskever and Wojciech Zaremba",
     "year": "2021",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2107.03374",
@@ -778,7 +778,7 @@
   {
     "key": "chollet2025arcagi2",
     "title": "ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems",
-    "authors": "Chollet, François and Knoop, Mike and Kamradt, Gregory and others",
+    "authors": "Chollet, François and Knoop, Mike and Kamradt, Gregory and Landers, Bryan and Pinkard, Henry",
     "year": "2025",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2505.11831",
@@ -825,7 +825,7 @@
   {
     "key": "cobbe2021training",
     "title": "Training Verifiers to Solve Math Word Problems",
-    "authors": "Karl Cobbe and Vineet Kosaraju and Mohammad Bavarian and others",
+    "authors": "Karl Cobbe and Vineet Kosaraju and Mohammad Bavarian and Mark Chen and Heewoo Jun and Lukasz Kaiser and Matthias Plappert and Jerry Tworek and Jacob Hilton and Reiichiro Nakano and Christopher Hesse and John Schulman",
     "year": "2021",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2110.14168",
@@ -881,7 +881,7 @@
   {
     "key": "corpus20261009209c2a554adc",
     "title": "LeanProgress: Guiding Search for Neural Theorem Proving via Proof Progress Prediction",
-    "authors": "George, R.J. and Huang, S. and Song, P. and Anandkumar, A.",
+    "authors": "George, R. J. and Huang, S. and Song, P. and Anandkumar, A.",
     "year": "2025",
     "venue": "Transactions on Machine Learning Research",
     "url": "not_reported",
@@ -901,7 +901,7 @@
     "title": "Intermediate Languages Matter: Formal Languages and LLMs affect Neurosymbolic Reasoning",
     "authors": "Beiser, A. and Penz, D. and Musliu, N.",
     "year": "2025",
-    "venue": "Joint of Posters, Demos, Workshops, and Tutorials of the 21st International Conference on Semantic Systems (SEMANTiCS-PDWT)",
+    "venue": "Joint of Posters, Demos, Workshops, and Tutorials of the International Conference on Semantic Systems (SEMANTiCS-PDWT)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -910,8 +910,8 @@
     "title": "CASP: An Evaluation Dataset for Formal Verification of C Code",
     "authors": "Niclas Hertzberg and Merlijn Sevenhuijsen and Liv Kåreborn and Anna Lokrantz",
     "year": "2026",
-    "venue": "not_reported",
-    "url": "not_reported",
+    "venue": "Bridging the Gap Between AI and Reality (AISoLA)",
+    "url": "https://doi.org/10.1007/978-3-032-07132-3_5",
     "study_ids": []
   },
   {
@@ -919,7 +919,7 @@
     "title": "Efficient PRM Training Data Synthesis via Formal Verification",
     "authors": "Kamoi, Ryo and Zhang, Yusen and Zhang, Nan and Das, Sarkar Snigdha Sarathi and Zhang, Ranran Haoran and Yin, Wenpeng and Zhang, Rui",
     "year": "2026",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -946,26 +946,26 @@
     "title": "TRIGO: Benchmarking Formal Mathematical Proof Reduction for Generative Language Models",
     "authors": "Xiong, J. and Shen, J. and Yuan, Y. and Wang, H. and Yin, Y. and Liu, Z. and Li, L. and Guo, Z. and Cao, Q. and Huang, Y. and Zheng, C. and Liang, X. and Zhang, M. and Liu, Q.",
     "year": "2023",
-    "venue": "not_reported",
-    "url": "not_reported",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2023.emnlp-main.711",
     "study_ids": []
   },
   {
     "key": "corpus202610097fd9cfb9dffb",
-    "title": "LARGE LANGUAGE MODELS MEET SYMBOLIC PROVERS FOR LOGICAL REASONING EVALUATION",
+    "title": "Large Language Models Meet Symbolic Provers for Logical Reasoning Evaluation",
     "authors": "Qi, C. and Ma, R. and Li, B. and Du, H. and Hui, B. and Wu, J. and Laili, Y. and He, C.",
     "year": "2025",
-    "venue": "not_reported",
+    "venue": "International Conference on Learning Representations (ICLR)",
     "url": "not_reported",
     "study_ids": []
   },
   {
     "key": "corpus202610098105bca28867",
     "title": "QUITE: Quantifying Uncertainty in Natural Language Text in Bayesian Reasoning Scenarios",
-    "authors": "Schrader, T.P. and Lange, L. and Razniewski, S. and Friedrich, A.",
+    "authors": "Schrader, Timo Pierre and Lange, Lukas and Razniewski, Simon and Friedrich, Annemarie",
     "year": "2024",
-    "venue": "not_reported",
-    "url": "not_reported",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2024.emnlp-main.153",
     "study_ids": []
   },
   {
@@ -982,7 +982,7 @@
     "title": "CLEVER: A Curated Benchmark for Formally Verified Code Generation",
     "authors": "Thakur, A. and Lee, J. and Tsoukalas, G. and Sistla, M. and Zhao, M. and Zetzsche, S. and Durrett, G. and Yue, Y. and Chaudhuri, S.",
     "year": "2025",
-    "venue": "not_reported",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "not_reported",
     "study_ids": []
   },
@@ -991,8 +991,8 @@
     "title": "Selene: Pioneering Automated Proof in Software Verification",
     "authors": "Zhang, L. and Lu, S. and Duan, N.",
     "year": "2024",
-    "venue": "not_reported",
-    "url": "not_reported",
+    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.98",
     "study_ids": []
   },
   {
@@ -1009,7 +1009,7 @@
     "title": "PROC2PDDL: Open-Domain Planning Representations from Texts",
     "authors": "Zhang, T. and Zhang, L. and Hou, Z. and Wang, Z. and Gu, Y. and Clark, P. and Callison-Burch, C. and Tandon, N.",
     "year": "2024",
-    "venue": "not_reported",
+    "venue": "Workshop on Natural Language Reasoning and Structured Explanations (NLRSE)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -1018,7 +1018,7 @@
     "title": "SokoBench: Evaluating Long-Horizon Planning and Reasoning in Large Language Models",
     "authors": "Monti, S. and Nicolini, C. and Pellegrini, G. and Staiano, J. and Lepri, B.",
     "year": "2026",
-    "venue": "not_reported",
+    "venue": "Transactions on Machine Learning Research",
     "url": "not_reported",
     "study_ids": []
   },
@@ -1027,17 +1027,17 @@
     "title": "Ineq-Comp: Benchmarking Human-Intuitive Compositional Reasoning in Automated Theorem Proving on Inequalities",
     "authors": "Zhao, H. and Geng, Y. and Tang, S. and Lin, Y. and Lyu, B. and Lin, H. and Jin, C. and Arora, S.",
     "year": "2025",
-    "venue": "not_reported",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "not_reported",
     "study_ids": []
   },
   {
     "key": "corpus20261009dea0b8561a54",
-    "title": "Natural2CTL: A Dataset for Natural Language Requirements and Their CTL Formal Equivalents.",
+    "title": "Natural2CTL: A Dataset for Natural Language Requirements and Their CTL Formal Equivalents",
     "authors": "Rim Zrelli and Henrique Amaral Misson and Maroua Ben Attia and Felipe Gohring de Magalhaes and Abdo Shabah and Gabriela Nicolescu",
     "year": "2024",
-    "venue": "not_reported",
-    "url": "not_reported",
+    "venue": "Requirements Engineering: Foundation for Software Quality (REFSQ)",
+    "url": "https://doi.org/10.1007/978-3-031-57327-9_13",
     "study_ids": []
   },
   {
@@ -1076,7 +1076,7 @@
     "title": "Abductive Reasoning with Probabilistic Commonsense",
     "authors": "Joseph Cotnareanu and Chiara Roverato and Han Zhou and Didier Chetelat and Yingxue Zhang and Mark Coates",
     "year": "2026",
-    "venue": "not_reported",
+    "venue": "International Conference on Machine Learning (ICML)",
     "url": "https://arxiv.org/abs/2605.08011",
     "study_ids": [
       "STUDY-dd67fd51fb18ebec28582955"
@@ -1115,16 +1115,7 @@
     "authors": "Ali Taheri and Alireza Taban and Sadegh Soudjani and Ashutosh Trivedi",
     "year": "2026",
     "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2511.09363v2",
-    "study_ids": []
-  },
-  {
-    "key": "coverage20261009s252",
-    "title": "LGMT: Logic-Grounded Metamorphic Testing for evaluating the reasoning reliability of LLMs",
-    "authors": "Zenghui Zhou and Man Li and Xiaoke Fang and Xinyi Zhou and Weibin Lin and Zheng Zheng",
-    "year": "2026",
-    "venue": "Knowledge-Based Systems",
-    "url": "https://doi.org/10.1016/j.knosys.2026.116324",
+    "url": "https://arxiv.org/abs/2511.09363",
     "study_ids": []
   },
   {
@@ -1241,14 +1232,23 @@
     "title": "The Lean 4 Theorem Prover and Programming Language",
     "authors": "de Moura, Leonardo and Ullrich, Sebastian",
     "year": "2021",
-    "venue": "Automated Deduction – CADE 28 (CADE)",
+    "venue": "International Conference on Automated Deduction (CADE)",
+    "url": "not_reported",
+    "study_ids": []
+  },
+  {
+    "key": "deraedt2007problog",
+    "title": "ProbLog: A Probabilistic Prolog and Its Application in Link Discovery",
+    "authors": "De Raedt, Luc and Kimmig, Angelika and Toivonen, Hannu",
+    "year": "2007",
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
     "url": "not_reported",
     "study_ids": []
   },
   {
     "key": "deveci2026arggym",
     "title": "ArgGYM: A Procedural, Engine-Verified Benchmark for Structured Defeasible Reasoning",
-    "authors": "İbrahim Ethem Deveci and Funda Tan Çalık and Barış Deniz Sağlam and Duygu Ataman",
+    "authors": "Deveci, İbrahim Ethem and Funda Tan Çalık and Barış Deniz Sağlam and Duygu Ataman",
     "year": "2026",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2609.38409",
@@ -1385,7 +1385,7 @@
   {
     "key": "gao2025herald",
     "title": "Herald: A Natural Language Annotated Lean 4 Dataset",
-    "authors": "Gao, Guoxiong and Wang, Yutong and Jiang, Jiedong and others",
+    "authors": "Gao, Guoxiong and Wang, Yutong and Jiang, Jiedong and Gao, Qi and Qin, Zihan and Xu, Tianyi and Dong, Bin",
     "year": "2025",
     "venue": "International Conference on Learning Representations (ICLR)",
     "url": "https://www.scopus.com/pages/publications/105010281745?origin=resultslist",
@@ -1396,7 +1396,7 @@
   {
     "key": "gao2025omnimath",
     "title": "Omni-MATH: A Universal Olympiad Level Mathematic Benchmark for Large Language Models",
-    "authors": "Gao, Bofei and Song, Feifan and Yang, Zhe and others",
+    "authors": "Gao, Bofei and Song, Feifan and Yang, Zhe and Cai, Zefan and Miao, Yibo and Dong, Qingxiu and Li, Lei and Ma, Chenghao and Chen, Liang and Xu, Runxin and Tang, Zhengyang and Wang, Benyou and Zan, Daoguang and Quan, Shanghaoran and Zhang, Ge and Sha, Lei and Zhang, Yichang and Ren, Xuancheng and Liu, Tianyu and Chang, Baobao",
     "year": "2025",
     "venue": "International Conference on Learning Representations (ICLR)",
     "url": "not_reported",
@@ -1427,7 +1427,7 @@
     "title": "Selective Classification for Deep Neural Networks",
     "authors": "Geifman, Yonatan and El-Yaniv, Ran",
     "year": "2017",
-    "venue": "Advances in Neural Information Processing Systems",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Paper.pdf",
     "study_ids": []
   },
@@ -1446,7 +1446,7 @@
     "authors": "Gestrin, Elliot and Kuhlmann, Marco and Seipp, Jendrik",
     "year": "2024",
     "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2405.04215v2",
+    "url": "https://arxiv.org/abs/2405.04215",
     "study_ids": [
       "STUDY-233280405fb347c431411b48"
     ]
@@ -1547,7 +1547,7 @@
     "title": "INTERPRET: Interactive Predicate Learning from Language Feedback for Generalizable Task Planning",
     "authors": "Muzhi Han and Yifeng Zhu and Song-Chun Zhu and Ying Nian Wu and Yuke Zhu",
     "year": "2024",
-    "venue": "Robotics: Science and Systems XX (RSS)",
+    "venue": "Robotics: Science and Systems (RSS)",
     "url": "https://doi.org/10.15607/rss.2024.xx.034",
     "study_ids": [
       "STUDY-f7d3ca5913141d3b66a61122"
@@ -1567,10 +1567,10 @@
   {
     "key": "he2024olympiadbench",
     "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
-    "authors": "He, Chaoqun and Luo, Renjie and Bai, Yuzhuo and others",
+    "authors": "He, Chaoqun and Luo, Renjie and Bai, Yuzhuo and Hu, Shengding and Thai, Zhen and Shen, Junhao and Hu, Jinyi and Han, Xu and Huang, Yujie and Zhang, Yuxiang and Liu, Jie and Qi, Lei and Liu, Zhiyuan and Sun, Maosong",
     "year": "2024",
-    "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
-    "url": "not_reported",
+    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.211",
     "study_ids": []
   },
   {
@@ -1596,9 +1596,9 @@
   {
     "key": "hendrycks2021math",
     "title": "Measuring Mathematical Problem Solving with the MATH Dataset",
-    "authors": "Hendrycks, Dan and Burns, Collin and Kadavath, Saurav and others",
+    "authors": "Hendrycks, Dan and Burns, Collin and Kadavath, Saurav and Arora, Akul and Basart, Steven and Tang, Eric and Song, Dawn and Steinhardt, Jacob",
     "year": "2021",
-    "venue": "Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "not_reported",
     "study_ids": []
   },
@@ -1687,7 +1687,7 @@
     "title": "LLMs for Mathematical Modeling: Towards Bridging the Gap between Natural and Mathematical Languages",
     "authors": "Huang, Xuhan and Shen, Qingning and Hu, Yan and Gao, Anningzhe and Wang, Benyou",
     "year": "2025",
-    "venue": "Findings of the Association for Computational Linguistics 2025 (NAACL)",
+    "venue": "Findings of the Association for Computational Linguistics: NAACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -1809,10 +1809,10 @@
   {
     "key": "jha2025itbench",
     "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks",
-    "authors": "Saurabh Jha and Rohan Arora and Yuji Watanabe and Takumi Yanagawa and Yinfang Chen and others",
+    "authors": "Saurabh Jha and Rohan R. Arora and Yuji Watanabe and Takumi Yanagawa and Yinfang Chen and Jackson Clark and Bhavya Bhavya and Mudit Verma and Harshit Kumar and Hirokuni Kitahara and Noah Zheutlin and Saki Takano and Divya Pathak and Felix George and Xinbo Wu and Bekir O. Turkkan and Gerard Vanloo and Michael Nidd and Ting Dai and Oishik Chatterjee and Pranjal Gupta and Suranjana Samanta and Pooja Aggarwal and Rong Lee and Jae-Wook Ahn and Debanjana Kar and Amit Paradkar and Yu Deng and Pratibha Moogi and Prateeti Mohapatra and Naoki Abe and Chandrasekhar Narayanaswami and Tianyin Xu and Lav R. Varshney and Ruchi Mahindru and Anca Sailer and Laura Shwartz and Daby Sow and Nicholas C. M. Fuller and Ruchir Puri",
     "year": "2025",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2502.05352",
+    "venue": "International Conference on Machine Learning (ICML)",
+    "url": "not_reported",
     "study_ids": []
   },
   {
@@ -1970,7 +1970,7 @@
     "title": "Cobblestone: A Divide-and-Conquer Approach for Automating Formal Verification",
     "authors": "Saketh Ram Kasibatla and Arpan Agrawal and Yuriy Brun and Sorin Lerner and Talia Ringer and Emily First",
     "year": "2026",
-    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE)",
+    "venue": "IEEE/ACM International Conference on Software Engineering (ICSE)",
     "url": "https://arxiv.org/abs/2410.19940",
     "study_ids": [
       "STUDY-835652403583f4357f265002"
@@ -2013,7 +2013,7 @@
     "authors": "Vedant Khandelwal and Vishal Pallagani and Biplav Srivastava and Francesca Rossi",
     "year": "2025",
     "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2412.01752v2",
+    "url": "https://arxiv.org/abs/2412.01752",
     "study_ids": [
       "STUDY-4603c54bd7a44bf8c3837b06"
     ]
@@ -2138,7 +2138,7 @@
     "title": "Verus: A Practical Foundation for Systems Verification",
     "authors": "Andrea Lattuada and Travis Hance and Jay Bosamiya and Matthias Brun and Chanhee Cho and Hayley LeBlanc and Pranav Srinivasan and Reto Achermann and Tej Chajed and Chris Hawblitzel and Jon Howell and Jacob R. Lorch and Oded Padon and Bryan Parno",
     "year": "2024",
-    "venue": "ACM SIGOPS 30th Symposium on Operating Systems Principles (SOSP)",
+    "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2198,7 +2198,7 @@
   {
     "key": "li2024behavior1k",
     "title": "BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation",
-    "authors": "Chengshu Li and Ruohan Zhang and Josiah Wong and Cem Gokmen and Sanjana Srivastava and others",
+    "authors": "Chengshu Li and Ruohan Zhang and Josiah Wong and Cem Gokmen and Sanjana Srivastava and Roberto Martín-Martín and Chen Wang and Gabrael Levine and Wensi Ai and Benjamin Martinez and Hang Yin and Michael Lingelbach and Minjune Hwang and Ayano Hiranaka and Sujay Garlanka and Arman Aydin and Sharon Lee and Jiankai Sun and Mona Anvari and Manasi Sharma and Dhruva Bansal and Samuel Hunter and Kyu-Young Kim and Alan Lou and Caleb R. Matthews and Ivan Villa-Renteria and Jerry Huayang Tang and Claire Tang and Fei Xia and Yunzhu Li and Silvio Savarese and Hyowon Gweon and C. Karen Liu and Jiajun Wu and Li Fei-Fei",
     "year": "2024",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2403.09227",
@@ -2327,7 +2327,7 @@
     "title": "A Survey on LLM Symbolic Reasoning",
     "authors": "Jindong Li and Yali Fu and Yang Yang and Jiahong Liu and Hongce Zhang and Haoxuan Li and Yutao Yue and Menglin Yang",
     "year": "2026",
-    "venue": "AAAI 2026 Bridge on Logical and Symbolic Reasoning in Language Models",
+    "venue": "AAAI Bridge on Logical and Symbolic Reasoning in Language Models",
     "url": "https://openreview.net/forum?id=L3zwjjdI1x",
     "study_ids": []
   },
@@ -2357,9 +2357,9 @@
   {
     "key": "lin2025zebralogic",
     "title": "ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning",
-    "authors": "Lin, Bill Yuchen and Bras, Ronan Le and Richardson, Kyle and Sharma, Ashish and Brahman, Faeze and others",
+    "authors": "Lin, Bill Yuchen and Le Bras, Ronan and Richardson, Kyle and Sabharwal, Ashish and Poovendran, Radha and Clark, Peter and Choi, Yejin",
     "year": "2025",
-    "venue": "Proceedings of the International Conference on Machine Learning (ICML)",
+    "venue": "International Conference on Machine Learning (ICML)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2379,7 +2379,7 @@
     "title": "LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning",
     "authors": "Liu, Jian and Cui, Leyang and Liu, Hanmeng and Huang, Danqing and Wang, Danqing and Zhang, Yue",
     "year": "2020",
-    "venue": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI)",
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2448,7 +2448,7 @@
     "title": "Training Language Models to Use Prolog as a Tool",
     "authors": "Niklas Mellgren and Peter Schneider-Kamp and Lukas Galke Poech",
     "year": "2026",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2458,24 +2458,6 @@
     "authors": "Savitha Sam Abraham and Marjan Alirezaie and Luc De Raedt",
     "year": "2024",
     "venue": "Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)",
-    "url": "not_reported",
-    "study_ids": []
-  },
-  {
-    "key": "localverify3_43",
-    "title": "CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes",
-    "authors": "Zhaoxuan Li and Qionglu Zhang and Hengyuan Liu and Xiaoyan Gu and Xianhui Lu and Hongbo Liu and Bingzheng Wang and Haihui Fan and Ziming Zhao and Rui Zhang and Li Zhou",
-    "year": "2026",
-    "venue": "Proceedings of the ACM on Software Engineering",
-    "url": "https://doi.org/10.1145/3808184",
-    "study_ids": []
-  },
-  {
-    "key": "localverify3_51",
-    "title": "Automatic assertion generation with LLM for ICS program verification",
-    "authors": "Kai Yang and Fugao Li and Ting Li and Yingjun Zhang and Limin Sun",
-    "year": "2026",
-    "venue": "Journal of Systems and Software",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2525,7 +2507,7 @@
     "authors": "Sirui Lu and Ruixuan Deng and Yanqiao Zhu and Zhengfeng Ji",
     "year": "2026",
     "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2609.19814v3",
+    "url": "https://arxiv.org/abs/2609.19814",
     "study_ids": [
       "STUDY-SEP26-2609.19814"
     ]
@@ -2658,9 +2640,9 @@
     "key": "merler2025viplan",
     "title": "ViPlan: A Benchmark for Visual Planning with Symbolic Predicates and Vision-Language Models",
     "authors": "Matteo Merler and Nicola Dainese and Minttu Alakuijala and Giovanni Bonetta and Pietro Ferrazzi and Yu Tian and Bernardo Magnini and Pekka Marttinen",
-    "year": "2025",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2505.13180",
+    "year": "2026",
+    "venue": "Findings of the Association for Computational Linguistics (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.1017",
     "study_ids": [
       "STUDY-edc629d70df9689f3edba6d3"
     ]
@@ -2708,7 +2690,7 @@
   {
     "key": "mirzadeh2025gsm",
     "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
-    "authors": "Mirzadeh, Iman and Alizadeh, Keivan and Shahrokhi, Hooman and others",
+    "authors": "Mirzadeh, Iman and Alizadeh-Vahid, Keivan and Shahrokhi, Hooman and Tuzel, Oncel and Bengio, Samy and Farajtabar, Mehrdad",
     "year": "2025",
     "venue": "International Conference on Learning Representations (ICLR)",
     "url": "not_reported",
@@ -2728,9 +2710,9 @@
   {
     "key": "molina2025robot",
     "title": "Robot Situation and Task Awareness Using Large Language Models and Ontologies",
-    "authors": "Vı́ctor A. Molina and Oriol Ruiz-Celada and Raúl Suárez and Jan Rosell and Isiah Zaplana",
+    "authors": "Víctor A. Molina and Oriol Ruiz-Celada and Raúl Suárez and Jan Rosell and Isiah Zaplana",
     "year": "2025",
-    "venue": "2025 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks Workshops (DSN-W)",
+    "venue": "Annual IEEE/IFIP International Conference on Dependable Systems and Networks Workshops (DSN-W)",
     "url": "https://doi.org/10.1109/dsn-w65791.2025.00045",
     "study_ids": [
       "STUDY-405463a5f5b9e15cc45d9270"
@@ -2840,7 +2822,7 @@
     "title": "MiniZinc: Towards a Standard CP Modelling Language",
     "authors": "Nethercote, N. and Stuckey, P. J. and Becket, R. and Brand, S. and Duck, G. J. and Tack, G.",
     "year": "2007",
-    "venue": "Principles and Practice of Constraint Programming (CP)",
+    "venue": "International Conference on Principles and Practice of Constraint Programming (CP)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -2874,15 +2856,6 @@
     "study_ids": [
       "STUDY-13d1b91308bf6e8f584a1c25"
     ]
-  },
-  {
-    "key": "ohrimenko2009propagation",
-    "title": "Propagation via Lazy Clause Generation",
-    "authors": "Ohrimenko, Olga and Stuckey, Peter J. and Codish, Michael",
-    "year": "2009",
-    "venue": "Constraints",
-    "url": "not_reported",
-    "study_ids": []
   },
   {
     "key": "olausson2023linc",
@@ -2962,18 +2935,18 @@
   {
     "key": "parmar2024logicbench",
     "title": "LogicBench: Towards Systematic Evaluation of Logical Reasoning Ability of Large Language Models",
-    "authors": "Parmar, Mihir and Patel, Nisarg and Varshney, Neeraj and others",
+    "authors": "Parmar, Mihir and Patel, Nisarg and Varshney, Neeraj and Nakamura, Mutsumi and Luo, Man and Mashetty, Santosh and Mitra, Arindam and Baral, Chitta",
     "year": "2024",
-    "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
     "url": "not_reported",
     "study_ids": []
   },
   {
     "key": "patel2024multilogieval",
     "title": "Multi-LogiEval: Towards Evaluating Multi-Step Logical Reasoning Ability of Large Language Models",
-    "authors": "Patel, Nisarg and Kulkarni, Mohith and Parmar, Mihir and others",
+    "authors": "Patel, Nisarg and Kulkarni, Mohith and Parmar, Mihir and Budhiraja, Aashna and Nakamura, Mutsumi and Varshney, Neeraj and Baral, Chitta",
     "year": "2024",
-    "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3033,7 +3006,7 @@
     "title": "Translation Validation",
     "authors": "A. Pnueli and M. Siegel and E. Singerman",
     "year": "1998",
-    "venue": "Tools and Algorithms for the Construction and Analysis of Systems",
+    "venue": "Tools and Algorithms for the Construction and Analysis of Systems (TACAS)",
     "url": "https://doi.org/10.1007/BFb0054170",
     "study_ids": []
   },
@@ -3105,9 +3078,9 @@
     "key": "przybocki2026doublyarxiv",
     "title": "Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery",
     "authors": "Przybocki, Benjamin and Mackey, John and Heule, Marijn J. H. and Subercaseaux, Bernardo",
-    "year": "2026",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2604.21187v1",
+    "year": "2027",
+    "venue": "Intelligent Computer Mathematics (CICM)",
+    "url": "https://doi.org/10.1007/978-3-032-38214-6_18",
     "study_ids": [
       "STUDY-0d623662a746ef58129af0ea"
     ]
@@ -3128,7 +3101,7 @@
     "title": "VirtualHome: Simulating Household Activities via Programs",
     "authors": "Puig, X. and Ra, K. and Boben, M. and Li, J. and Wang, T. and Fidler, S. and Torralba, A.",
     "year": "2018",
-    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3159,7 +3132,7 @@
     "title": "NL4Opt Competition: Formulating Optimization Problems Based on Their Natural Language Descriptions",
     "authors": "Rindranirina Ramamonjison and Timothy T. L. Yu and Raymond Li and Haley Li and Giuseppe Carenini and Bissan Ghaddar and Shiqi He and Mahdi Mostajabdaveh and Amin Banitalebi-Dehkordi and Zirui Zhou and Yong Zhang",
     "year": "2023",
-    "venue": "Advances in Neural Information Processing Systems, Competitions Track (NeurIPS)",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Competitions Track",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3215,17 +3188,6 @@
     "study_ids": []
   },
   {
-    "key": "richter2025beyond",
-    "title": "Beyond Postconditions: Can Large Language Models infer Formal Contracts for Automatic Software Verification?",
-    "authors": "Cedric Richter and Heike Wehrheim",
-    "year": "2025",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2510.12702",
-    "study_ids": [
-      "STUDY-9a63a8d6bab5d5e1ac56f22f"
-    ]
-  },
-  {
     "key": "robinson1965machine",
     "title": "A Machine-Oriented Logic Based on the Resolution Principle",
     "authors": "Robinson, John Alan",
@@ -3249,7 +3211,7 @@
     "authors": "Enrico Saccon and Matteo Saveriano and Edoardo Lamon and Luigi Palopoli and Marco Roveri",
     "year": "2025",
     "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2502.19135v2",
+    "url": "https://arxiv.org/abs/2502.19135",
     "study_ids": [
       "STUDY-21d237c91c68cab98d94253e"
     ]
@@ -3298,10 +3260,10 @@
   },
   {
     "key": "shao2024chinatravel",
-    "title": "ChinaTravel: A Real-World Benchmark for Language Agents in Chinese Travel Planning.",
-    "authors": "Jie-Jing Shao and Xiao-Wen Yang and Bo-Wen Zhang and Baizhi Chen and Wen-Da Wei and Guohao Cai and Zhenhua Dong and Lan-Zhe Guo and Yu-feng Li",
-    "year": "2024",
-    "venue": "not_reported",
+    "title": "ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents",
+    "authors": "Jie-Jing Shao and Bo-Wen Zhang and Xiao-Wen Yang and Baizhi Chen and Si-Yu Han and Jinghao Pang and Wen-Da Wei and Guohao Cai and Zhenhua Dong and Lan-Zhe Guo and Li, Yu-Feng",
+    "year": "2026",
+    "venue": "International Conference on Learning Representations (ICLR)",
     "url": "https://arxiv.org/abs/2412.13682",
     "study_ids": [
       "STUDY-6481f4ddfe7ed3f7b101bc4f"
@@ -3370,7 +3332,7 @@
   {
     "key": "silva2025inferring",
     "title": "Inferring multiple helper Dafny assertions with LLMs",
-    "authors": "Álvaro Silva and Alexandra Mendes and Ruben Martins",
+    "authors": "Silva, Álvaro and Alexandra Mendes and Ruben Martins",
     "year": "2025",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2511.00125",
@@ -3381,7 +3343,7 @@
   {
     "key": "silva2026proofpulse",
     "title": "ProofPulse: Interactive Proof Coverage Analysis for Dafny",
-    "authors": "Álvaro F. Silva and Ruben Martins and Alexandra Mendes",
+    "authors": "Silva, Álvaro F. and Ruben Martins and Alexandra Mendes",
     "year": "2026",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2608.30818",
@@ -3496,7 +3458,7 @@
     "title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
     "authors": "Suzgun, Mirac and Scales, Nathan and Schärli, Nathanael and others",
     "year": "2023",
-    "venue": "Findings of the Association for Computational Linguistics 2023 (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3550,7 +3512,7 @@
     "title": "ProofWriter: Generating Implications, Proofs, and Abductive Statements over Natural Language",
     "authors": "Tafjord, Oyvind and Dalvi, Bhavana and Clark, Peter",
     "year": "2021",
-    "venue": "Findings of the Association for Computational Linguistics (ACL-IJCNLP)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL-IJCNLP",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3579,7 +3541,7 @@
     "title": "LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models",
     "authors": "Tantakoun, Marcus and Muise, Christian and Zhu, Xiaodan",
     "year": "2025",
-    "venue": "Findings of the Association for Computational Linguistics 2025 (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -3643,7 +3605,7 @@
     "title": "NSF-CoT: Neuro-Symbolic Formal Verification of Chain-of-Thought Faithfulness in Contextual Question Answering",
     "authors": "Vishal Pramanik and Maisha Maliha and Nathaniel D. Bastian and Alvaro Velasquez and Susmit Jha and Sumit Kumar Jha",
     "year": "2026",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "https://doi.org/10.18653/v1/2026.findings-acl.516",
     "study_ids": [
       "STUDY-55b0bab62963265261dbfa87"
@@ -3676,7 +3638,7 @@
     "title": "PrefRAG: Correcting Semantic Errors in Auto-Formalization for Logical Reasoning with Program Preference RAG",
     "authors": "Yuyin Zhou and Yongmei Liu",
     "year": "2026",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "https://doi.org/10.18653/v1/2026.findings-acl.795",
     "study_ids": [
       "STUDY-05e48c4108967648065f13a8"
@@ -3775,7 +3737,7 @@
     "title": "MENTOR: Fixing introductory programming assignments with formula-based fault localization and LLM-driven program repair",
     "authors": "Pedro Orvalho and Mikoláš Janota and Vasco Manquinho",
     "year": "2026",
-    "venue": "The Journal of Systems and Software",
+    "venue": "Journal of Systems and Software",
     "url": "https://doi.org/10.1016/j.jss.2025.112690",
     "study_ids": [
       "STUDY-0df22b37a9a58e70d65b321c"
@@ -3861,7 +3823,7 @@
   {
     "key": "taxonomya0502025",
     "title": "LTLCodeGen: Code Generation of Syntactically Correct Temporal Logic for Robot Task Planning",
-    "authors": "Behrad Rabiei and Mahesh Kumar A.R. and Zhirui Dai and Surya L.S.R. Pilla and Qiyue Dong and Nikolay Atanasov",
+    "authors": "Behrad Rabiei and Kumar A. R., Mahesh and Zhirui Dai and Surya L. S. R. Pilla and Qiyue Dong and Nikolay Atanasov",
     "year": "2025",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
     "url": "https://doi.org/10.1109/iros60139.2025.11246351",
@@ -3874,7 +3836,7 @@
     "title": "LTRAG: Enhancing Autoformalization and Self-refinement for Logical Reasoning with Thought-Guided RAG",
     "authors": "Ruikang Hu and Shaoyu Lin and Yeliang Xiu and Yongmei Liu",
     "year": "2025",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "https://doi.org/10.18653/v1/2025.findings-acl.126",
     "study_ids": [
       "STUDY-b2764309b743aa0e64004783"
@@ -3911,17 +3873,6 @@
     "url": "https://doi.org/10.1038/s42256-025-01164-x",
     "study_ids": [
       "STUDY-2ecc23c28ef0113a6e98aeea"
-    ]
-  },
-  {
-    "key": "taxonomya0622025",
-    "title": "ReasonAlign: A Prompt-Based Framework for Zero-Shot Schema Alignment Across Data Sources",
-    "authors": "Jiutao Zhou and Chenyu Zhang and Peirong Ma and Weiguang Qu and Masaru Kitsuregawa and Yanhui Gu",
-    "year": "2025",
-    "venue": "IEEE International Conference on Big Data (Big Data)",
-    "url": "https://doi.org/10.1109/bigdata66926.2025.11401798",
-    "study_ids": [
-      "STUDY-d0bcaf5b1eb2664110e93934"
     ]
   },
   {
@@ -4057,11 +4008,20 @@
     ]
   },
   {
+    "key": "trivedi2024appworld",
+    "title": "AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents",
+    "authors": "Trivedi, H. and Khot, T. and Hartmann, M. and Manku, R. and Dong, V. and Li, E. and Gupta, S. and Sabharwal, A. and Balasubramanian, N.",
+    "year": "2024",
+    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "url": "not_reported",
+    "study_ids": []
+  },
+  {
     "key": "tsoukalas2024putnambench",
     "title": "PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition",
     "authors": "Tsoukalas, G. and Lee, J. and Jennings, J. and Xin, J. and Ding, M. and Jennings, M. and Thakur, A. and Chaudhuri, S.",
     "year": "2024",
-    "venue": "Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "not_reported",
     "study_ids": []
   },
@@ -4092,7 +4052,7 @@
     "title": "PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change",
     "authors": "Karthik Valmeekam and Matthew Marquez and Alberto Olmo and Sarath Sreedharan and Subbarao Kambhampati",
     "year": "2023",
-    "venue": "Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "not_reported",
     "study_ids": []
   },
@@ -4143,7 +4103,7 @@
   {
     "key": "wang2022supernaturalinstructions",
     "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
-    "authors": "Yizhong Wang and Swaroop Mishra and Pegah Alipoormolabashi and Yeganeh Kordi and Amirreza Mirzaei and others",
+    "authors": "Yizhong Wang and Swaroop Mishra and Pegah Alipoormolabashi and Yeganeh Kordi and Amirreza Mirzaei and Atharva Naik and Arjun Ashok and Arut Selvan Dhanasekaran and Anjana Arunkumar and David Stap and Eshaan Pathak and Giannis Karamanolakis and Haizhi Lai and Ishan Purohit and Ishani Mondal and Jacob Anderson and Kirby Kuznia and Krima Doshi and Kuntal Kumar Pal and Maitreya Patel and Mehrad Moradshahi and Mihir Parmar and Mirali Purohit and Neeraj Varshney and Phani Rohitha Kaza and Pulkit Verma and Ravsehaj Singh Puri and Rushang Karia and Savan Doshi and Shailaja Keyur Sampat and Siddhartha Mishra and Sujan Reddy A and Sumanta Patro and Tanay Dixit and Xudong Shen",
     "year": "2022",
     "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
     "url": "https://arxiv.org/abs/2204.07705",
@@ -4270,8 +4230,8 @@
   },
   {
     "key": "white2025livebench",
-    "title": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
-    "authors": "White, Colin and Dooley, Samuel and Roberts, Manley and others",
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "authors": "White, Colin and Dooley, Samuel and Roberts, Manley and Pal, Arka and Feuer, Benjamin and Jain, Siddhartha and Shwartz-Ziv, Ravid and Jain, Neel and Saifullah, Khalid and Dey, Sreemanti and Shubh-Agrawal and Sandha, Sandeep and Naidu, Siddartha and Hegde, Chinmay and LeCun, Yann and Goldstein, Tom and Neiswanger, Willie and Goldblum, Micah",
     "year": "2025",
     "venue": "International Conference on Learning Representations (ICLR)",
     "url": "not_reported",
@@ -4408,7 +4368,7 @@
     "title": "TravelPlanner: A Benchmark for Real-World Planning with Language Agents",
     "authors": "Xie, Jian and Zhang, Kai and Chen, Jiangjie and Zhu, Tinghui and Lou, Renze and Tian, Yuandong and Xiao, Yanghua and Su, Yu",
     "year": "2024",
-    "venue": "Proceedings of the International Conference on Machine Learning (ICML)",
+    "venue": "International Conference on Machine Learning (ICML)",
     "url": "not_reported",
     "study_ids": []
   },
@@ -4494,8 +4454,8 @@
     "title": "Deliberate Planning in Language Models with Symbolic Representation",
     "authors": "Siheng Xiong and Zhangding Liu and Jieyu Zhou and Yusen Su",
     "year": "2025",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2505.01479v3",
+    "venue": "Advances in Cognitive Systems",
+    "url": "https://arxiv.org/abs/2505.01479",
     "study_ids": [
       "STUDY-4d81eb1c2d7eb88da3a89459"
     ]
@@ -4593,7 +4553,7 @@
     "title": "Coupling Large Language Models with Logic Programming for Robust and General Reasoning from Text",
     "authors": "Yang, Zhun and Ishay, Adam and Lee, Joohyung",
     "year": "2023",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "https://doi.org/10.18653/v1/2023.findings-acl.321",
     "study_ids": [
       "STUDY-05845ed7de18b842303bad7d"
@@ -4604,7 +4564,7 @@
     "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
     "authors": "Yang, Kaiyu and Swope, Aidan M. and Gu, Alex and Chalamala, Rahul and Song, Peiyang and Yu, Shixing and Godil, Saad and Prenger, Ryan and Anandkumar, Anima",
     "year": "2023",
-    "venue": "Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
     "url": "https://www.scopus.com/pages/publications/85187392761?origin=resultslist",
     "study_ids": [
       "STUDY-798714057f08ed73677859c8"
@@ -4748,10 +4708,10 @@
   {
     "key": "ying2024lean",
     "title": "Lean Workbook: A Large-Scale Lean Problem Set Formalized from Natural Language Math Problems",
-    "authors": "Ying, Huaiyuan and Wu, Zijian and Geng, Yihan and others",
+    "authors": "Ying, Huaiyuan and Wu, Zijian and Geng, Yihan and Wang, Jiayu and Lin, Dahua and Chen, Kai",
     "year": "2024",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2406.03847",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
+    "url": "https://www.scopus.com/pages/publications/105000509336?origin=resultslist",
     "study_ids": [
       "STUDY-52b9f9383c2924906e1899a2"
     ]
@@ -4850,6 +4810,15 @@
     ]
   },
   {
+    "key": "zhang2022pythonbycontract",
+    "title": "Python-by-Contract Dataset",
+    "authors": "Zhang, Jiyang and Ristin, Marko and Schanely, Phillip and Van De Venn, Hans Wernher and Gligoric, Milos",
+    "year": "2022",
+    "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+    "url": "not_reported",
+    "study_ids": []
+  },
+  {
     "key": "zhang2024agentsafetybench",
     "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
     "authors": "Zhexin Zhang and Shiyao Cui and Yida Lu and Jingzhuo Zhou and Junxiao Yang and Hongning Wang and Minlie Huang",
@@ -4874,7 +4843,7 @@
     "title": "Autoformalization in the Wild: Assessing LLMs on Real-World Mathematical Definitions",
     "authors": "Lan Zhang and Marco Valentino and Andre Freitas",
     "year": "2025",
-    "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
     "url": "https://doi.org/10.18653/v1/2025.emnlp-main.90",
     "study_ids": [
       "STUDY-bdf6923f54430dbb77cdd054"
@@ -4885,7 +4854,7 @@
     "title": "Building A Proof-Oriented Programmer That Is 64% Better Than GPT-4o Under Data Scarcity",
     "authors": "Dylan Zhang and Justin Wang and Tianran Sun",
     "year": "2025",
-    "venue": "Findings of the Association for Computational Linguistics (ACL)",
+    "venue": "Findings of the Association for Computational Linguistics: ACL",
     "url": "https://doi.org/10.18653/v1/2025.findings-acl.1186",
     "study_ids": [
       "STUDY-002cc9da69ce730f0d401bff",
@@ -5012,17 +4981,6 @@
     ]
   },
   {
-    "key": "zhao2026rgdt",
-    "title": "RGDT-Bench: Benchmarking LLM Reasoning for Rule-Governed Decisions and Their Justifications",
-    "authors": "Jianpeng Zhao and Haihua Xu and Haoyang Zhang and Shuang Qian and Yixiang Tang and Xintao Wang and Kun Sun and Pei Wu and Shuhan Zhong and Pengyang Wang",
-    "year": "2026",
-    "venue": "not_reported",
-    "url": "https://arxiv.org/abs/2609.34455",
-    "study_ids": [
-      "STUDY-SEP26-2609.34455"
-    ]
-  },
-  {
     "key": "zhao2026satquest",
     "title": "SATQuest: A Verifier for Logical Reasoning Evaluation and Reinforcement Fine-Tuning of LLMs",
     "authors": "Yanxiao Zhao and Yaqian Li and Zihao Bo and Rinyoichi Takezoe and Haojia Hui and Mo Guang and Lei Ren and Xiaolin Qin and Kaiwen Long",
@@ -5056,7 +5014,7 @@
   {
     "key": "zheng2024natural",
     "title": "NATURAL PLAN: Benchmarking LLMs on Natural Language Planning",
-    "authors": "Zheng, Huaixiu Steven and Mishra, Swaroop and Zhang, Hugh and others",
+    "authors": "Zheng, Huaixiu Steven and Mishra, Swaroop and Zhang, Hugh and Chen, Xinyun and Chen, Minmin and Nova, Azade and Hou, Le and Cheng, Heng-Tze and Le, Quoc V. and Chi, Ed H. and Zhou, Denny",
     "year": "2024",
     "venue": "not_reported",
     "url": "https://arxiv.org/abs/2406.04520",
@@ -5076,7 +5034,7 @@
     "title": "Analytical Reasoning of Text",
     "authors": "Wanjun Zhong and Siyuan Wang and Duyu Tang and Zenan Xu and Daya Guo and Yining Chen and Jiahai Wang and Jian Yin and Ming Zhou and Nan Duan",
     "year": "2022",
-    "venue": "Findings of the Association for Computational Linguistics (NAACL)",
+    "venue": "Findings of the Association for Computational Linguistics: NAACL",
     "url": "not_reported",
     "study_ids": []
   },
@@ -5182,7 +5140,7 @@
     "title": "Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages",
     "authors": "Max Zuo and Francisco Piedrahita Velez and Xiaochen Li and Michael L. Littman and Stephen H. Bach",
     "year": "2025",
-    "venue": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)",
+    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)",
     "url": "https://doi.org/10.18653/v1/2025.naacl-long.560",
     "study_ids": []
   }
