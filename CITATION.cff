@@ -5,6 +5,18 @@ title: "Solver-in-the-Loop: A Survey of Symbolic Solver Integration in Large Lan
 authors:
   - family-names: Geng
     given-names: Yishuai
+  - family-names: Xiao
+    given-names: Guohui
+  - family-names: Qi
+    given-names: Guilin
+  - family-names: Wu
+    given-names: Tianxing
+  - family-names: Zhang
+    given-names: Peifeng
+  - family-names: Ma
+    given-names: Xinshuo
+  - family-names: Han
+    given-names: Xujie
 version: v0.2.2
 date-released: 2026-10-13
 repository-code: "https://github.com/YishuaiGeng/Solver-in-the-Loop-Survey"

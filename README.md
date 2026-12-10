@@ -51,7 +51,7 @@ Cite the companion repository when using its catalogue, data, or figures.
 
 ```bibtex
 @misc{geng2026solvers_companion,
-  author = {Yishuai Geng},
+  author = {Yishuai Geng and Guohui Xiao and Guilin Qi and Tianxing Wu and Peifeng Zhang and Xinshuo Ma and Xujie Han},
   title = {Solver-in-the-Loop: A Survey of Symbolic Solver Integration in Large Language Model Reasoning — Companion Repository},
   year = {2026},
   howpublished = {GitHub repository},
