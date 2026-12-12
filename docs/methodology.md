@@ -1,6 +1,6 @@
 # Scope and interpretation
 
-This companion accompanies *Solver-in-the-Loop: A Survey of Symbolic Solver Integration in Large Language Model Reasoning*. It provides the literature catalogue, taxonomy, cited bibliography, illustrations, and descriptive analyses supporting the review.
+This companion accompanies *Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning*. It provides the literature catalogue, taxonomy, cited bibliography, illustrations, and descriptive analyses supporting the review.
 
 ## Review scope
 

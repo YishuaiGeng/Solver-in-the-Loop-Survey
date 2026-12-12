@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A systematic survey of symbolic solver integration in large language model reasoning, with an interactive study catalogue and manuscript figures.">
-  <title>Solver-in-the-Loop: A Survey of Symbolic Solver Integration in Large Language Model Reasoning</title>
+  <title>Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning</title>
   <link rel="icon" type="image/svg+xml" href="assets/branding/solver-in-the-loop-mascot.svg">
   <link rel="stylesheet" href="style.css">
   <script src="catalogue.js" defer></script>
@@ -28,7 +28,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="container">
         <img class="hero-logo" src="assets/branding/solver-in-the-loop.svg" alt="" width="1795" height="461">
-        <h1 id="title">A Survey of Symbolic Solver Integration in Large Language Model Reasoning</h1>
+        <h1 id="title">A Survey of Symbolic Solver Integration for Large Language Model Reasoning</h1>
         <p class="authors">Yishuai Geng<sup>1,2</sup>, Guohui Xiao<sup>1,2,*</sup>, Guilin Qi<sup>1,2</sup>, Tianxing Wu<sup>1,2</sup>, Peifeng Zhang<sup>1,2</sup>, Xinshuo Ma<sup>1,2</sup>, Xujie Han<sup>1,2</sup></p>
         <p class="affiliation"><sup>1</sup>School of Computer Science and Engineering, Southeast University, China</p>
         <p class="affiliation"><sup>2</sup>Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Ministry of Education, China</p>
@@ -44,7 +44,7 @@
     <section id="abstract" class="section abstract">
       <div class="container prose">
         <h2>Abstract</h2>
-        <p>Large language models (LLMs) increasingly interact with symbolic solvers, but the empirical benefits of this integration remain difficult to compare across tasks and evaluation protocols. Based on searches of five bibliographic sources, this survey systematically reviews 1,459 studies whose earliest public reports appeared between January 2020 and October 2026. We organize solver integration into five non-exclusive functional roles, distinguished by how the system uses the solver's output: symbolic solving, verification, diagnosis and repair, search control, and learning supervision. We distinguish these roles from the interaction mechanisms that realize them, which are characterized by topology, invocation control, intervention granularity, and information exchange, together with multi-solver orchestration and solver placement across training and inference. Synthesizing selected within-study comparisons across logical reasoning, optimization, planning, theorem proving, and program verification, we find task-specific effects of symbolic computation, diagnostic feedback, and solver-derived supervision. Their direction and size depend on the base model, the computational budget, and the task, and additional feedback or training does not improve every evaluated configuration. Our reliability analysis separates successful proof construction for fixed formal targets from the acceptance of generated representations, whose faithfulness to the original task requires separate assessment, and distinguishes improvements under retained inference-time checking from transfer without the checker. The synthesis identifies research priorities in semantic validation, adaptive intervention, and evaluation of computational cost and generalization.</p>
+        <p>Large language models (LLMs) increasingly interact with symbolic solvers, but the empirical benefits of this integration remain difficult to compare across tasks and evaluation protocols. Based on searches of five bibliographic sources, this survey systematically reviews 1,459 studies whose earliest public reports appeared between January 2020 and October 2026. We organize solver integration into five non-exclusive functional roles, distinguished by how the system uses the solver's output: symbolic solving, verification, diagnosis and repair, search control, and learning supervision. We further characterize the interaction mechanisms that realize these roles by their topology, invocation control, intervention granularity, information exchange, multi-solver orchestration, and solver placement across training and inference. Building on this taxonomy, we synthesize selected within-study comparisons in logical reasoning, constraint solving, planning, theorem proving, and program verification to assess the effects of solver integration. These effects vary in direction and magnitude with the base model, the computational budget, and the task. Additional solver feedback or training improves some configurations but yields null or adverse effects in others. Our reliability analysis distinguishes formal correctness, semantic faithfulness, and task-level correctness, and organizes the associated requirements into four reliability boundaries. We further propose evaluation measures that separate solver acceptance from task-level correctness. The synthesis identifies research priorities in semantic validation, adaptive intervention, and the evaluation of computational cost and generalization.</p>
       </div>
     </section>
 

@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-12-13 — Title and abstract update
+
+- Updated the survey title to "Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning" across the homepage, README, citation metadata, and documentation.
+- Synchronized the homepage abstract with the revised manuscript abstract.
+
 ## 2026-12-03 — Final manuscript alignment
 
 - Synchronized the project homepage abstract, figure captions, and all twelve numbered figures with the finalized manuscript, including both Figure 2 panels.
