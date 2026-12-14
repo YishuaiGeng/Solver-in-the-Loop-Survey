@@ -2,10 +2,10 @@
   <img src="assets/branding/solver-in-the-loop.svg" alt="Solver-in-the-Loop logo" width="320">
 </p>
 
-<h1 align="center">A Survey of Symbolic Solver Integration for Large Language Model Reasoning</h1>
+<h1 align="center">A Survey of Integrating Symbolic Solvers into Large Language Model Reasoning</h1>
 
 <p align="center">
-  Yishuai Geng · Guohui Xiao · Guilin Qi · Tianxing Wu · Peifeng Zhang · Xinshuo Ma · Xujie Han
+  Yishuai Geng · Guohui Xiao · Guilin Qi · Peifeng Zhang · Xinshuo Ma · Xujie Han
 </p>
 
 <div align="center">
@@ -51,8 +51,8 @@ Cite the companion repository when using its catalogue, data, or figures.
 
 ```bibtex
 @misc{geng2026solvers_companion,
-  author = {Yishuai Geng and Guohui Xiao and Guilin Qi and Tianxing Wu and Peifeng Zhang and Xinshuo Ma and Xujie Han},
-  title = {Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning — Companion Repository},
+  author = {Yishuai Geng and Guohui Xiao and Guilin Qi and Peifeng Zhang and Xinshuo Ma and Xujie Han},
+  title = {Solver-in-the-Loop: A Survey of Integrating Symbolic Solvers into Large Language Model Reasoning — Companion Repository},
   year = {2026},
   howpublished = {GitHub repository},
   url = {https://github.com/YishuaiGeng/Solver-in-the-Loop-Survey}

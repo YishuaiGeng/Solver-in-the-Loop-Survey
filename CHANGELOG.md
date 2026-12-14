@@ -1,5 +1,11 @@
 # Updates
 
+## 2026-12-14 — Title and author list update
+
+- Updated the survey title to "Solver-in-the-Loop: A Survey of Integrating Symbolic Solvers into Large Language Model Reasoning" across the homepage, README, citation metadata, and documentation.
+- Updated the author list to Yishuai Geng, Guohui Xiao, Guilin Qi, Peifeng Zhang, Xinshuo Ma, and Xujie Han.
+- Synchronized the homepage abstract with the current manuscript.
+
 ## 2026-12-13 — Title and abstract update
 
 - Updated the survey title to "Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning" across the homepage, README, citation metadata, and documentation.

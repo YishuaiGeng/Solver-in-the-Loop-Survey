@@ -1,6 +1,6 @@
-# Solver-in-the-Loop: A Survey of Symbolic Solver Integration for Large Language Model Reasoning
+# Solver-in-the-Loop: A Survey of Integrating Symbolic Solvers into Large Language Model Reasoning
 
-Yishuai Geng, Guohui Xiao, Guilin Qi, Tianxing Wu, Peifeng Zhang, Xinshuo Ma, and Xujie Han
+Yishuai Geng, Guohui Xiao, Guilin Qi, Peifeng Zhang, Xinshuo Ma, and Xujie Han
 
 School of Computer Science and Engineering, Southeast University, China
 
