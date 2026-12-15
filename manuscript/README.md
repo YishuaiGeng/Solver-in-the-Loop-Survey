@@ -6,7 +6,7 @@ School of Computer Science and Engineering, Southeast University, China
 
 Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Ministry of Education, China
 
-Manuscript in preparation.
+Manuscript under review.
 
 Companion materials correspond to the manuscript snapshot dated 2026-12-03.
 

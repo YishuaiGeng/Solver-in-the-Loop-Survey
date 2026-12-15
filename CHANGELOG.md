@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-12-15 — Abstract and status update
+
+- Synchronized the homepage abstract with the submitted manuscript (interaction patterns; formal support versus task-level correctness).
+- Updated the manuscript status to "Manuscript under review."
+
 ## 2026-12-14 — Title and author list update
 
 - Updated the survey title to "Solver-in-the-Loop: A Survey of Integrating Symbolic Solvers into Large Language Model Reasoning" across the homepage, README, citation metadata, and documentation.

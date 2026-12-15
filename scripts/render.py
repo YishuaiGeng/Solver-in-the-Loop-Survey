@@ -164,6 +164,7 @@ def render():
     paper_link = source_link('Paper', paper_url) if paper_url else 'Paper · coming soon'
     paper_status = {
         'in_preparation': 'Manuscript in preparation.',
+        'under_review': 'Manuscript under review.',
         'preprint': 'Preprint available.',
         'published': 'Published paper.',
     }[links['status']]
